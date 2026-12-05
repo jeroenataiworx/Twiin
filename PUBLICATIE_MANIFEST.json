@@ -1,0 +1,1168 @@
+{
+  "generator": "ResearchMaster GitHub Static Export",
+  "version": "0.1.9",
+  "mkdocsBaseline": "1.0.6",
+  "generatedAtUtc": "2026-12-05T11:33:47.319073+00:00",
+  "sourcePackageName": "input",
+  "documentation": {
+    "name": "AORTA",
+    "version": "8.5.2"
+  },
+  "sourceFiles": [
+    {
+      "path": "__pagetree.json",
+      "sha256": "069a90439964a788582b7faba1c29966ea29e97f2f8120fc82ae318ee65b9b06"
+    },
+    {
+      "path": "assets/020cf73b1bdc4d06d30a431b76baf83913b90c622cbbb171dd2c6e3c0cd0b3df.png",
+      "sha256": "020cf73b1bdc4d06d30a431b76baf83913b90c622cbbb171dd2c6e3c0cd0b3df"
+    },
+    {
+      "path": "assets/02ee1844c7395e2336eceb4c394337d474162c8b3edb863a1eae6213cea53e1c.png",
+      "sha256": "02ee1844c7395e2336eceb4c394337d474162c8b3edb863a1eae6213cea53e1c"
+    },
+    {
+      "path": "assets/093ad39a7e0b160e742ce90573854d3583217fed163fe890cbf9a33553cd1eb1.png",
+      "sha256": "093ad39a7e0b160e742ce90573854d3583217fed163fe890cbf9a33553cd1eb1"
+    },
+    {
+      "path": "assets/0fd4cce084620032c87126c606c4367cea13c3f0915fe9d0ff92576b2134e8ad.png",
+      "sha256": "0fd4cce084620032c87126c606c4367cea13c3f0915fe9d0ff92576b2134e8ad"
+    },
+    {
+      "path": "assets/1e24ac640d531d77f3f53a3ced88cacc78159ff224a9590fd9c292b4f31eb0e5.png",
+      "sha256": "1e24ac640d531d77f3f53a3ced88cacc78159ff224a9590fd9c292b4f31eb0e5"
+    },
+    {
+      "path": "assets/1e33f90f8669f5ec52763274ffbc2cc746b79779e00407f2c2ea5e38a114dc41.png",
+      "sha256": "1e33f90f8669f5ec52763274ffbc2cc746b79779e00407f2c2ea5e38a114dc41"
+    },
+    {
+      "path": "assets/243d41bf386e3667a4410de0c09869f2697b2ce6f8452cf3e8cd32ec52976c88.png",
+      "sha256": "243d41bf386e3667a4410de0c09869f2697b2ce6f8452cf3e8cd32ec52976c88"
+    },
+    {
+      "path": "assets/279f8ac93a81b640cc5cf0bd7039dbb51ccee8c1052bb7fb5765ea322526cea4.png",
+      "sha256": "279f8ac93a81b640cc5cf0bd7039dbb51ccee8c1052bb7fb5765ea322526cea4"
+    },
+    {
+      "path": "assets/2be87a3b91d327b1ec86de8f5585dea9a6784fcd407856c18e79e7e414407559.png",
+      "sha256": "2be87a3b91d327b1ec86de8f5585dea9a6784fcd407856c18e79e7e414407559"
+    },
+    {
+      "path": "assets/2ccdd33e9310201d53a99bf6ffc28045f7bff0b92789e5803d07b8a4fb1a82ae.png",
+      "sha256": "2ccdd33e9310201d53a99bf6ffc28045f7bff0b92789e5803d07b8a4fb1a82ae"
+    },
+    {
+      "path": "assets/3077939e979b82a962c95205fa49872e19801752c85677521a2318a885a0e751.png",
+      "sha256": "3077939e979b82a962c95205fa49872e19801752c85677521a2318a885a0e751"
+    },
+    {
+      "path": "assets/339b184d61b748a832ca2a33b3248540efcaf340b40baa4488b45617813764d4.png",
+      "sha256": "339b184d61b748a832ca2a33b3248540efcaf340b40baa4488b45617813764d4"
+    },
+    {
+      "path": "assets/35215c0c249cffcd972efeb18b7379222bcf623dd8372cc32505a2d98dfb4b5a.png",
+      "sha256": "35215c0c249cffcd972efeb18b7379222bcf623dd8372cc32505a2d98dfb4b5a"
+    },
+    {
+      "path": "assets/3528cc1ae503d198f49b0bda1d1f327bc8732cd359d3cf038f0601644f696e08.png",
+      "sha256": "3528cc1ae503d198f49b0bda1d1f327bc8732cd359d3cf038f0601644f696e08"
+    },
+    {
+      "path": "assets/3c2a5887efcc173cb58a49675cb794f906e20fab04bb9680db33661014834f8d.png",
+      "sha256": "3c2a5887efcc173cb58a49675cb794f906e20fab04bb9680db33661014834f8d"
+    },
+    {
+      "path": "assets/4376cfbb14dd9c07665b3217e0f266e5eb11ef65f8d42422d108924569bbd8b1.png",
+      "sha256": "4376cfbb14dd9c07665b3217e0f266e5eb11ef65f8d42422d108924569bbd8b1"
+    },
+    {
+      "path": "assets/4f97d0ebfc1dab4dc5bbeb16456cbb3f0e444c26d48a65021d0c09b507adb4e1.png",
+      "sha256": "4f97d0ebfc1dab4dc5bbeb16456cbb3f0e444c26d48a65021d0c09b507adb4e1"
+    },
+    {
+      "path": "assets/563f1afa93e437ad25e657d7b85a67c84f471aa9e91dd4b94b9ed9d0eae5dcda.png",
+      "sha256": "563f1afa93e437ad25e657d7b85a67c84f471aa9e91dd4b94b9ed9d0eae5dcda"
+    },
+    {
+      "path": "assets/5790340b84e5f7eeb6bcfa756c07d22411cf52277f79072ccffbbfcece020531.jpg",
+      "sha256": "5790340b84e5f7eeb6bcfa756c07d22411cf52277f79072ccffbbfcece020531"
+    },
+    {
+      "path": "assets/58e5bd5550394c8067b7a0399c16da2dac6c50d8fa96dd98abb10f6b560de413.png",
+      "sha256": "58e5bd5550394c8067b7a0399c16da2dac6c50d8fa96dd98abb10f6b560de413"
+    },
+    {
+      "path": "assets/595a96f6ef75ffe8163ab3844c51757587ebcf88bcdf4697e147cd0515e0508c.png",
+      "sha256": "595a96f6ef75ffe8163ab3844c51757587ebcf88bcdf4697e147cd0515e0508c"
+    },
+    {
+      "path": "assets/631d8ccbb0fe1074dca8bb5c8be148670cc211252af229018a5e1ca3f0cbee4e.png",
+      "sha256": "631d8ccbb0fe1074dca8bb5c8be148670cc211252af229018a5e1ca3f0cbee4e"
+    },
+    {
+      "path": "assets/6baf6ca371a02f52eae0bb78129593686e3c505ce74775b997ec4c026dd1bf3e.png",
+      "sha256": "6baf6ca371a02f52eae0bb78129593686e3c505ce74775b997ec4c026dd1bf3e"
+    },
+    {
+      "path": "assets/6f5183f3906f4f56a4df36dbcf9a258b7b179235a198b019ebbbc2d7847171c9.jpg",
+      "sha256": "6f5183f3906f4f56a4df36dbcf9a258b7b179235a198b019ebbbc2d7847171c9"
+    },
+    {
+      "path": "assets/79309c6fde106ceaabae4bbf9e234977fd243480db5d4f5bf00c1506c472c9dc.png",
+      "sha256": "79309c6fde106ceaabae4bbf9e234977fd243480db5d4f5bf00c1506c472c9dc"
+    },
+    {
+      "path": "assets/7c4d316d61bca8b07c2ea807397ffa4d2af4230ade7bbf692e486138148850d6.png",
+      "sha256": "7c4d316d61bca8b07c2ea807397ffa4d2af4230ade7bbf692e486138148850d6"
+    },
+    {
+      "path": "assets/851b28e23213317dd203be771f8dc213b6bf82bc38a89c8d568fd501db5912a6.png",
+      "sha256": "851b28e23213317dd203be771f8dc213b6bf82bc38a89c8d568fd501db5912a6"
+    },
+    {
+      "path": "assets/8e62e56547a01f5778e5fd9c78155ce4b21c3afb0bb2161db01b2458719d80e8.png",
+      "sha256": "8e62e56547a01f5778e5fd9c78155ce4b21c3afb0bb2161db01b2458719d80e8"
+    },
+    {
+      "path": "assets/9373abf727a2e5520522cbf77237837cd82d3b64df53eaa4e73899c11a888e62.png",
+      "sha256": "9373abf727a2e5520522cbf77237837cd82d3b64df53eaa4e73899c11a888e62"
+    },
+    {
+      "path": "assets/973ede6bd448850ddd9721f69133c7f7dfeb5ee41d604fabfc54085d60506f1f.png",
+      "sha256": "973ede6bd448850ddd9721f69133c7f7dfeb5ee41d604fabfc54085d60506f1f"
+    },
+    {
+      "path": "assets/99a5e52d7b4ed1c6c568bf60bb12bc6d6cb85b3b480c1c7d4ddeb95657e27a60.png",
+      "sha256": "99a5e52d7b4ed1c6c568bf60bb12bc6d6cb85b3b480c1c7d4ddeb95657e27a60"
+    },
+    {
+      "path": "assets/9c0a6a0582643e02c6c2c31881bb848033f85f74f97ccf85f9bc2d7ba4ae8b4f.png",
+      "sha256": "9c0a6a0582643e02c6c2c31881bb848033f85f74f97ccf85f9bc2d7ba4ae8b4f"
+    },
+    {
+      "path": "assets/9da4991a2dfa381db34ca355ac91f47b4a637abeca62d83d5dc4c1c97c449b8e.png",
+      "sha256": "9da4991a2dfa381db34ca355ac91f47b4a637abeca62d83d5dc4c1c97c449b8e"
+    },
+    {
+      "path": "assets/a16276eddfd4c0e9bfc6f31f9c5958116d897ef973be7606582b17ee2ecb5b9d.png",
+      "sha256": "a16276eddfd4c0e9bfc6f31f9c5958116d897ef973be7606582b17ee2ecb5b9d"
+    },
+    {
+      "path": "assets/a50fffe38339294067e28d928a8f30825b23421218d631dd08f6a23003f0eb24.png",
+      "sha256": "a50fffe38339294067e28d928a8f30825b23421218d631dd08f6a23003f0eb24"
+    },
+    {
+      "path": "assets/a6ea75ae95998c48c8a993ce593374cd03f57f83cbbae296ddd9d255870b1b4a.png",
+      "sha256": "a6ea75ae95998c48c8a993ce593374cd03f57f83cbbae296ddd9d255870b1b4a"
+    },
+    {
+      "path": "assets/aaaabff8b41861089a92de37ec739368923e2e520ccaa2362618172ab2ad681a.png",
+      "sha256": "aaaabff8b41861089a92de37ec739368923e2e520ccaa2362618172ab2ad681a"
+    },
+    {
+      "path": "assets/b15ab1b0d11efc59a2e3a94ade9ab9fc6bf9bd71b3bc99505fe5d6df6c32cee8.png",
+      "sha256": "b15ab1b0d11efc59a2e3a94ade9ab9fc6bf9bd71b3bc99505fe5d6df6c32cee8"
+    },
+    {
+      "path": "assets/b479432ed332ff0ca0365894a0f5cc37b1d67b58ba71f35522509fba79632d3b.png",
+      "sha256": "b479432ed332ff0ca0365894a0f5cc37b1d67b58ba71f35522509fba79632d3b"
+    },
+    {
+      "path": "assets/b7ea73b3949e4e30906639c3264a8cb597f52e88378cdc5b7924f8b26ef46a1a.png",
+      "sha256": "b7ea73b3949e4e30906639c3264a8cb597f52e88378cdc5b7924f8b26ef46a1a"
+    },
+    {
+      "path": "assets/c5cdd0d3fbb8315a9a37b0166f96bce9ebcfeb1635ce7df6f45dd812b9d254d7.png",
+      "sha256": "c5cdd0d3fbb8315a9a37b0166f96bce9ebcfeb1635ce7df6f45dd812b9d254d7"
+    },
+    {
+      "path": "assets/ccf7c821c50a46daa617a135063d035c18e012abb6c70e588f4d7e5c07e0559a.png",
+      "sha256": "ccf7c821c50a46daa617a135063d035c18e012abb6c70e588f4d7e5c07e0559a"
+    },
+    {
+      "path": "assets/d8ff9f217b70f819195805f3471f876fe303fe647c3b81baa192cffc4d7d78c9.png",
+      "sha256": "d8ff9f217b70f819195805f3471f876fe303fe647c3b81baa192cffc4d7d78c9"
+    },
+    {
+      "path": "assets/e5eabf9086f08e0b8c16d12c21c0158f7e21e25f913b3469f6b1a25c1e5f60b7.jpg",
+      "sha256": "e5eabf9086f08e0b8c16d12c21c0158f7e21e25f913b3469f6b1a25c1e5f60b7"
+    },
+    {
+      "path": "assets/e6e4d45e98c4f0ddcfeaf931a9bb39a9cf43a8ef1ff97dde37a2f77f2cba5c3f.png",
+      "sha256": "e6e4d45e98c4f0ddcfeaf931a9bb39a9cf43a8ef1ff97dde37a2f77f2cba5c3f"
+    },
+    {
+      "path": "assets/ea0936c1ef444a9461b9c6a8e0f886930e4e10dfbe761ca413cb536229ceb411.png",
+      "sha256": "ea0936c1ef444a9461b9c6a8e0f886930e4e10dfbe761ca413cb536229ceb411"
+    },
+    {
+      "path": "assets/ea6f40e22206720cd631abf215473728955500867b798dedddd799fc7f9b5469.png",
+      "sha256": "ea6f40e22206720cd631abf215473728955500867b798dedddd799fc7f9b5469"
+    },
+    {
+      "path": "assets/eb815b8a960a9cebccfad62da65986e5346f4cae1dad9484a8987df864644665.png",
+      "sha256": "eb815b8a960a9cebccfad62da65986e5346f4cae1dad9484a8987df864644665"
+    },
+    {
+      "path": "assets/ecdd9fab8d527323b74427f3e93eac780ebd08e5e4d8d272311b5fba95f42cb9.png",
+      "sha256": "ecdd9fab8d527323b74427f3e93eac780ebd08e5e4d8d272311b5fba95f42cb9"
+    },
+    {
+      "path": "assets/fbbc3885a420d51ee8c86b08f4225208a58eaa1706a534819be1749ff75f7bc3.png",
+      "sha256": "fbbc3885a420d51ee8c86b08f4225208a58eaa1706a534819be1749ff75f7bc3"
+    },
+    {
+      "path": "assets/fc78e290f3962678284ba543dfe7d8572a8b8baa771c4083e768003e92ea478f.png",
+      "sha256": "fc78e290f3962678284ba543dfe7d8572a8b8baa771c4083e768003e92ea478f"
+    },
+    {
+      "path": "assets/ff13ea979cc69e3a53b45442d43ecdc815ef915c023fc7a9380c40b8e0f0a210.jpg",
+      "sha256": "ff13ea979cc69e3a53b45442d43ecdc815ef915c023fc7a9380c40b8e0f0a210"
+    },
+    {
+      "path": "catalog.ttl",
+      "sha256": "1ac25edbbe54d9d44d73fb3c934d6bfc52df786bd09b45dbf1b5e6080ad73669"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-1-doelgroepen.md",
+      "sha256": "d69ba60ca176c86c5286b68f5f7d45a73d89b610a90002dbc1ca4de6635761a2"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-afsprakenstelsel.md",
+      "sha256": "6814e837e7571c6c52b0c51599ddf4ebad6e01ca82210cb6c074dea155bedf0d"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-beheerovereenkomst.md",
+      "sha256": "bcc671250c2a868cfb7df7afb6b2a0130ec4cc6a963022a62c710a34f08c2a9f"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-bewijs-van-validatie.md",
+      "sha256": "b4928ff2338685f5eda2b8ea9ac0fe5aff9024dd96850871599d9e527ee3cb6d"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-deelnemersovereenkomst.md",
+      "sha256": "a977a42951264cb6981e5a7e830c55f0bd2070383bab0008c0d795ec9fb5d397"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-dienstverleningsovereenkomst.md",
+      "sha256": "f8038c6112846ad194be82957cb1cfbf082aa02b4c15d9bc170bd9d3b91a8a33"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-dossierhouder.md",
+      "sha256": "614279a2cac660997df9390c476f8a1c660b43e86859b11f3a886e268c55aff7"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-dossierontvanger.md",
+      "sha256": "a47def1fcbb09910ab1063baf52891aa21037a74409e9c233e3723530ab413b2"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-dossierraadpleger.md",
+      "sha256": "daceb04e6ad243e8b57e238e71458098eb75a63546064cbe2ae79e54e49b5c08"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-gemeenschappelijke-voorzieningen.md",
+      "sha256": "fd1270eabbd5537d764e4b4f702c65a6de2c1e652b8aecb21e32a5ed8f625636"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-governance.md",
+      "sha256": "c61a46362d94e2fac518db7ff69ae8625bbd7c719251af91c26204234b9578b2"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-gtk-beheerder.md",
+      "sha256": "b5d8b2bbc1c8a75920a94c9255c051a265dcb6eccd5341c5cbea794ec3e2c7d1"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-gtk-leverancier.md",
+      "sha256": "695f6e6fee2ca086a88b551176f3436ea80f992ef9a2694b21429bf6faecb737"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-gtk.md",
+      "sha256": "eeba572acae7dfab4d11ca88f491a5f595054848600f5f5ba5e6254e87ef53fe"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-incident.md",
+      "sha256": "e3f898a2d3e38e427e7821dcbe2865b352f6f22a6be9451efbe644605ebe21e0"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-regio.md",
+      "sha256": "86af1271ca8dea4dc6c2b875e96eac1637c1b55b443a037ccde5d0fe4228d439"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-samenwerkingsvoorwaarden.md",
+      "sha256": "fd9606ee1fdf9ee9483e6f873a6122d294587ac0d8a3e68a911a4b8fdbcdbd5d"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-servicedesk-twiin-deelnemer.md",
+      "sha256": "1135e8da7c0c4ebec7b7721ea4869468813a5e9924770f331dfa80859ad23f60"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-tijdlijn.md",
+      "sha256": "b9c2e9acdcfaf34d8b001fdbcbd5da115c42d1da01e4736a698c2b919ab13795"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-beheerorganisatie.md",
+      "sha256": "a5fd4a492a7308c0476f00050bf254859c009e7a0e6354689a20cdfad079bea6"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-bestuur.md",
+      "sha256": "29bed7544392bd250aea5531ee43ab1f059f323a9d4fffd8b665a6870a6f2257"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-casemanager.md",
+      "sha256": "55f6d7bf28f0e71d90f9a1bde115c47b2b7745369841941f530e3a57e75a7d76"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-deelnemer.md",
+      "sha256": "0ae49da277748a680477335dee35e0608d59a5afbe713e91c1ce16d2f4e8d517"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-dienstverlener.md",
+      "sha256": "f34fb7754e4cdbfc88ba8248455201d4a1ef15648f05e7586ddc3bce78204094"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-organisatie.md",
+      "sha256": "891aa06098a48bc1f5a964ca2870e2e1afcc8c0f9993da862487414d81c9a343"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-samenwerkingsverband.md",
+      "sha256": "c2486e837e9df414a9bef0d3ef9f3f626400feff3328a8adfe5aee07d8b2f09c"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-serviceportaal.md",
+      "sha256": "fc94ab9cc531dd8d3578e5a96b385fa433ee0e9dcfa052b685ebebbde4cd4470"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-vertrouwensmodel.md",
+      "sha256": "52bcbe4e165d6e9ce786113363990107edea3ed14be035a95631138b6a04b7f0"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-twiin-voorwaarden.md",
+      "sha256": "617579479bbe3491b686891301ed99a51103c11184beaa755a4ec18e84ce51eb"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-verklaring-gtk-beheerder.md",
+      "sha256": "5e13e7c7faeecf34aa3b2f5fdf3f956e32ec886e19de16812d6066deacf37c9e"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-verklaring-gtk-leveranciers.md",
+      "sha256": "f25be079f52c28916ae006974ee70df70a8792354ceb0e6b52d14a245ca7933e"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-verklaring-twiin-dienstverlener.md",
+      "sha256": "7a369c00e1dd901981c42ae157b308073fbcd3caca42118f42bc0d877d201753"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen/begrip-zorgtoepassing.md",
+      "sha256": "92ca5d4e682b15400b00014c1b2c6146f4142e72e787e2f78225fbc3e58a5bec"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-2-begrippen.md",
+      "sha256": "ba09c64caaf7f40a4c71be8a1772513f72d7289987ce358dc8a6a8ec931055d8"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-3-schrijfwijze-van-objecten.md",
+      "sha256": "8dfe80fe8e0759bab233424582871822de28a2a075d8cd17e166d1aaadc3b1cd"
+    },
+    {
+      "path": "markdown/1-leeswijzer/1-4-afsprakenstelsel-in-pdf.md",
+      "sha256": "9b2c88eedf155110ab6e9c6de949ceb251885b11ea6fd2b29464c0a6718812e4"
+    },
+    {
+      "path": "markdown/1-leeswijzer.md",
+      "sha256": "2bae5d933a3a1a5049f26876f3b13670aee14b3e2e66c790a03c8c312829e6c6"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-1-kern-volume-1-uitwisselpatroon-overview/10-1-2-uitwisselpatroon-indexed-pull-geindexeerde-.md",
+      "sha256": "a56d1b0f963fbca86f64bdafb178e4f68a317b32ae4ff7b824fbc09623e303e3"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-1-kern-volume-1-uitwisselpatroon-overview/10-1-3-uitwisselpatroon-push-versturen.md",
+      "sha256": "b9ee7597c2415249cf4a6161a46f2bfc50805e28e62ee845e33eb03d4095d071"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-1-kern-volume-1-uitwisselpatroon-overview/10-1-4-uitwisselpatroon-notified-pull-versturen-no.md",
+      "sha256": "a86cee2dcd1cea315ace76766185836ffdf282f0be84f8004e829902b0ccc4fd"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-1-kern-volume-1-uitwisselpatroon-overview/10-1-5-uitwisselpatroon-pull-gerichte-bevraging.md",
+      "sha256": "0f735080de7ace75e8a1f77a44fee9d5f5ba894c6c5f42b6af1bf9aef89d96f4"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-1-kern-volume-1-uitwisselpatroon-overview.md",
+      "sha256": "5867db154c59a791d414e6d2b481ab3fad2e7a8ce4d48457086141ac13369be7"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-1-10-generieke-functie-toestemming.md",
+      "sha256": "35aa438dcb054a9d47fefc89164559db71dc755760ce6601390840827315d32b"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-1-11-generieke-functie-lokalisatie.md",
+      "sha256": "d9aae11740492a1820480fae8f49551d47690306ed407a2c8f7591787522edbe"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-1-12-generieke-functie-netwerkbeveiliging.md",
+      "sha256": "88f7dac3f061fc606f484cc16ce8c5f5cb9189a71a936ec17e3c3943da5e3609"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-1-6-generieke-functie-autorisatie.md",
+      "sha256": "b511d9496470e32d0d84abaf3a3c7f14152c1e1c7ee248ef700cdd46d44f56ac"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-1-7-generieke-functie-identificatie-en-authenti.md",
+      "sha256": "540eb6395f1cd2468b51a00c62b1fa23bb0941420b7d36de9c0bcc7a6e745ef7"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-1-9-generieke-functie-logging.md",
+      "sha256": "b76a2dbbf7b13b57fee1d359eb0b993ac7d4677400c0f601b8ae41e71155228f"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies/10-7-8-generieke-functie-adressering.md",
+      "sha256": "5681fde30e0b1c3ef5ec3324ddc885ce4e1fbf1524857a9e760c0c61775ca563"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-0b-generieke-functies.md",
+      "sha256": "d1bdb48e21772c03010cdf12696eb66b495c9bedb1706df907543f67e8cd3cad"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements/10-2-3-tta-fhir-notified-pull/10-2-3-1-notified-pull-data-interactions.md",
+      "sha256": "a92b36e2cd39ff1350e6dde108ccecc6fbaf48715654f18d0889f65712456a26"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements/10-2-3-tta-fhir-notified-pull/pve-notified-pull.md",
+      "sha256": "9e3e88c20e6b1cd7836ce6a3ee67b505f8e0805c837079b8a70d41b9ac7adc3a"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements/10-2-3-tta-fhir-notified-pull.md",
+      "sha256": "b375578cbeb9b6528782726696e747cf0f9e4df1692df1086a96661d32081ac7"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements.md",
+      "sha256": "fcf553e5eebd82ce4b506e34a46da5a2aba3649ccfb703d47a34443e52bfb401"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md",
+      "sha256": "f2a4784ceff5b9ea07ff4bdfc694d6072f486eb6e6bacaa87b16ad1370273d76"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md",
+      "sha256": "695997d49d6765a9d2289816b320794a5bad624309cb4fc608667d4cc9b84afd"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-3-twiin-03-get-workflow-task.md",
+      "sha256": "b1d53680df18b0e487f2afe4924f58b472c0e65382729eb16264828db74bfa01"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-4-twiin-04-search-resource-s.md",
+      "sha256": "7f5cd7d03908105f84a1ee5c82a9f749b22a7befae247d2867042a5c4e685ee3"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-5-twiin-05-retrieve-resource.md",
+      "sha256": "7e2a861f589d7763da0ce227a945195016eac23abe3ebc9d02da9d3b01bebd40"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-6-twiin-06-wado-ws.md",
+      "sha256": "96d0b5b574932407a9002bd9ef5319a7fc09e67c6a0fba09ea8d56a33acc3a85"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query/10-4-2-1-iti-38-examples.md",
+      "sha256": "f7b3217fe671a9dd111551561308adf45fc17bd3371946c56a72b2ceabfa0056"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query.md",
+      "sha256": "e4d78d07fb0f83059b38478a94cb8b7f307d981b652f6abd0ec612c109702b92"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve/10-4-3-1-iti-39-examples.md",
+      "sha256": "c5c8b838ca0ec3560cd044123db0548419fe4920a9535061384edb498b74c959"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve.md",
+      "sha256": "883809b470fcbba7dcd0ae6184e462fd4096fdfe94e9dd5f39b6d0716e475da4"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d/10-4-6-1-rad-75-examples.md",
+      "sha256": "f9b3c05e52262ece275018f0c50664b7f9108beba8ad27bb42fe0bf72f2955d8"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d.md",
+      "sha256": "bf644d8da24f8c1df37af06c6cfdedbe78405cf1d2b48c58374aee981a2b5086"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-5-10-ihe-iti-90-get-healthcare-service.md",
+      "sha256": "7ad8b939462769dc1292add9815869f56acc127400ed8646c7bf1abf8702307c"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-5-11-twiin-08-get-activitydefinition-plandefinition.md",
+      "sha256": "0c63d11a2e886646431302a4e54bcb91ef542b254963eb63044134d9b745faab"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta.md",
+      "sha256": "ff20655e9d77fff589eb2eb496f9cd70464723c9ded23e19c672e6262808b738"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-10-netwerk-level-security-mtls-1-3/pve-netwerkbeveiliging.md",
+      "sha256": "bcafaddff761578084fb219c3a1ffa556ee467fd3440ac2e2876bfb9aefc52a9"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-10-netwerk-level-security-mtls-1.md",
+      "sha256": "25e1a991d813eac70db55cb0f1fad3be6c1a39a4e24b272107134238c7f5720e"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-5-tta-fhir-authentication-authorization/pve-authorization.md",
+      "sha256": "f5c6f934dd04d7e562323b8e31e09f120548517350935ac1635e00a11513df3c"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-5-tta-fhir-authentication-authorization.md",
+      "sha256": "109baefbf4cc230055030604d3103e0e65e3adb382756c7fe4d07626279e8bdb"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-6-tta-localisation.md",
+      "sha256": "db1d0788d89c774063da286d550a4650a4569fc04e79e7ee1d29d2008b0813c8"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-7-tta-patient-consent/10-1-10-1-eisen-toestemming.md",
+      "sha256": "6f2c73c607f4233e95de6e0ec67e5741ddf23d7508563ad7c8afd2835799c795"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-7-tta-patient-consent.md",
+      "sha256": "f56a3c5cb0a51384230ec1087c9adea7a4958cfde3d0a499de145a808cd96c4e"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-8-tta-addressing/pve-adressering.md",
+      "sha256": "d21683182a56b89112e64802b79524c77827b441a7dbaf9028ae42e93bcca0c8"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-8-tta-addressing.md",
+      "sha256": "054ff4deca58141ad118e6abcddb02c5bab85e420751393b05b1ba11347d5628"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-9-tta-logging/10-1-9-1-eisen-logging.md",
+      "sha256": "dbf5530f85071eab6550d0531005620f98f5297655b679f8e64569a831937301"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-9-tta-logging.md",
+      "sha256": "5477f1a725e7a93b73b11fb0db09ca6dcce1abeab2e54af1e05b5c8a6ccac60a"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-4-1-tta-identification-authentication/eisen-identificatie-en-authenticatie.md",
+      "sha256": "450a86da90a56cfc8bc1aa54368a0f32cbd9f9a019413a4a10aac31fa20828a5"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-4-1-tta-identification-authentication.md",
+      "sha256": "42aaffebf8746017af87cd2b5fe36d3f1a5f7188329531f5f0b66d7b7e63ba98"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf.md",
+      "sha256": "e1793985eeac32d2dc92c5bcd06ff7b9a377b5e7e1bd39f4c8134683cbe5bc1c"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-3-14-1-zorg-ab-transacties.md",
+      "sha256": "62b82333ab848cc8528ab44a0896df2b30cd90383caee29b6ec5f524f6c99f27"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-3-14-2-mitz-transacties.md",
+      "sha256": "6472e41712896892530b9f72a448f84465690a10b5f873006b0a975afd1e55dd"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-1-identification-and-authentication/10-4-5-ihe-iti-40-provide-x-user-assertion.md",
+      "sha256": "35c57bc0b08c68eefb1f62e637a707718ed8d87520b59c31af07107cca94f316"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-1-identification-and-authentication.md",
+      "sha256": "f81eeaac6455acd384fc95c65b66160db0cc97a867b85cd8332ebe5a31594358"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request/10-2-5-1-appendix-token-request-examples.md",
+      "sha256": "ccb69297f03e7bfdc8ab328e6c47b72e7db57abfb8bf6c9393dc6c4141ae28c2"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md",
+      "sha256": "77165cd584b79af2d2188178134ed2fb11dd2b246f2f746c16a5bc39668a0f02"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization.md",
+      "sha256": "cc31bf35f5108a001434cd823ac9f16c70f0ed85cd15008a7a6d12d922d0b0b9"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-4-logging/10-4-1-ihe-iti-20-record-audit-event.md",
+      "sha256": "736e66c828b015133103e230a42f265c2a679717a1e20f7e6c5a64f86b9b0588"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-4-logging/10-4-7-ihe-iti-81-retrieve-audit-record.md",
+      "sha256": "c4ea192a42a6d4eb1ee6aafe5e4a917a592034ab5bdb5d956de49739e2071e3a"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-4-logging/10-4-8-ihe-iti-82-retrieve-syslog-event.md",
+      "sha256": "4fe7e1788e3ad1ec32421285cfefea6e9b5413d8247ca1ab0c20fbe8b4cf7da1"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-4-logging.md",
+      "sha256": "9eabe029a4eb4ba5e508d70c234a0d6acf2884c46c15e272bab0b0fb38cc9713"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-6-localisation.md",
+      "sha256": "3c8460c1275005c49bad5027efad77e675ef0d6bb3af8a0d574554b68e8479d1"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-7-network-level-security/10-4-9-ihe-iti-1-maintain-time.md",
+      "sha256": "b950a088f1342c0d0ae7466ec6e5f44e5885588287b9cc5167302b3589fe4260"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-7-network-level-security/http-header-hygiene.md",
+      "sha256": "8aca8e7837009b0c84e0276f3c0c21caffc6b100e838a212f01ab8838c2d7373"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-7-network-level-security.md",
+      "sha256": "b0ddd5ffc168f96c108b1a21f9c771822b2a08b26265a34f9dd9a28a0ff72750"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe.md",
+      "sha256": "a91850d06da981eb9ef34889ce70e63fa89365a6f1ed880ad449a07a599aa52c"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-5-kern-volume-3-content/10-5-1-document-beeld-gebaseerde-metadata.md",
+      "sha256": "a94ae44fdfcd99abf9401a5d72685e5de6170e1317e7169a2f387f242a4dccc9"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0/10-5-kern-volume-3-content.md",
+      "sha256": "d8ba37a0432b64c60cd5a2227c950c307abb448623e412997c69e31cfd530d5b"
+    },
+    {
+      "path": "markdown/10-technische-kern-1-2-0.md",
+      "sha256": "19eb89af83e0a58c8bc260bf89027dd74460c42529ca62508235ce2895bf9126"
+    },
+    {
+      "path": "markdown/2-release-informatie/2-1-voorgaande-releases.md",
+      "sha256": "f68d6cf89cd2d1669597ab2887f1e87cbfbd86a4ed3dca3941c6dfe282fca23d"
+    },
+    {
+      "path": "markdown/2-release-informatie.md",
+      "sha256": "17258573e9137baec514471243efac3f1c0d8f708e8a224cd2f7e2871db4002a"
+    },
+    {
+      "path": "markdown/3-visie.md",
+      "sha256": "ff32843e20c76b238430d723a9cfcfc5dd411f9b6ff77159317d5bf4ff0e412c"
+    },
+    {
+      "path": "markdown/4-architectuur/4-1-context.md",
+      "sha256": "f83b495e165e2ca62711bad8881c167627295275e20b7491a9af1fe41473c8c8"
+    },
+    {
+      "path": "markdown/4-architectuur/4-1-twiin-principes.md",
+      "sha256": "2bc7cf90d8864c55811283f2794f6d65e3da64e7a89385ac201200668f039d12"
+    },
+    {
+      "path": "markdown/4-architectuur/4-3-conceptuele-architectuur.md",
+      "sha256": "a6dba29befc52196548431f60f5411edd40b73b242458497b06f298efb9da676"
+    },
+    {
+      "path": "markdown/4-architectuur/4-4-logische-architectuur.md",
+      "sha256": "08407dbdd0474230886681051feb1d5c972e024a34143dafe7c1feb893a89d43"
+    },
+    {
+      "path": "markdown/4-architectuur/4-5-fysieke-architectuur.md",
+      "sha256": "ec83d349a5074d0e1bddf830e2692adb63777a5fd8c50120bf6a6e9efc887c92"
+    },
+    {
+      "path": "markdown/4-architectuur.md",
+      "sha256": "63f33cdd7d8c7c67eb0817b1f95fe6b3ba22fbdf01bd975d9ddf29517fe6a59c"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-1-vertrouwen-identificatie.md",
+      "sha256": "f577dff49debd962cd74c9de5bab8e3c217f35252343ce1341feb93166ecd285"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-2-vertrouwen-authenticatie.md",
+      "sha256": "b00647b1faa64720a91cbe392011d97271156640503da74cb2882a590a0030fa"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-3-vertrouwen-autorisatie.md",
+      "sha256": "77b622f8e5fc77dca14ab88f215531f415d9789a15e24827ad4b928a4140346c"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-4-vertrouwen-behandelrelatie.md",
+      "sha256": "6397be4465ad7eb583794e9e84a996dc56782c8d956e928cc15bde9356835b13"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-5-vertrouwen-patienttoestemming.md",
+      "sha256": "ef821de1c2b90d2fa622751868a917afe0ca7686490c2f12f664db8c22e06b6a"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-6-vertrouwen-logging.md",
+      "sha256": "ff32820601bd1d27504fe3bb39c2720e5208eeeaf9b6f559b6c3563bb30802b3"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel/5-7-vertrouwen-transparantie.md",
+      "sha256": "4cf6fe26e068feb99ea7cf6971e47623601d2453ab4519de81b939645a514e1e"
+    },
+    {
+      "path": "markdown/5-vertrouwensmodel.md",
+      "sha256": "bae5bb1e607fc5953faf2afa2da33d2b00b0b07796968aa88077941b1bf5e316"
+    },
+    {
+      "path": "markdown/6-governance/6-1-deelnemersovereenkomst.md",
+      "sha256": "942520f7de6bfb864084c2f9f5bea6612cbce51c6830c21ee6ccda35d2a064a7"
+    },
+    {
+      "path": "markdown/6-governance/6-2-verklaring-twiin-dienstverlener.md",
+      "sha256": "d8e725c5d7439b9167203c1c80213720f3bf2eb48146b33c9c040814e03caa36"
+    },
+    {
+      "path": "markdown/6-governance/6-3-verklaring-gtk-beheerder.md",
+      "sha256": "36f3f323d82f70920afadcd5607b090e84f6178504644d464dea67dfa2f5709c"
+    },
+    {
+      "path": "markdown/6-governance/6-4-releasebeleid.md",
+      "sha256": "47b6b8b5049c46e24b2f552bff1676394691fc15fcbd5d87419b2e0f0920b64c"
+    },
+    {
+      "path": "markdown/6-governance/6-4-verklaring-gtk-leverancier.md",
+      "sha256": "fe583240784136caa8de6e4e78b4aff981bd157ac499dde8a2aafb792b9c5c0e"
+    },
+    {
+      "path": "markdown/6-governance/6-5-reglement.md",
+      "sha256": "9b43f5b386391d04925f97ba1fc9be3e5872a588505b6a22a6533f22319f5235"
+    },
+    {
+      "path": "markdown/6-governance.md",
+      "sha256": "220e3440304a60d178cb4ec88b842e56c155c4fb778efa96c255ec40232519b3"
+    },
+    {
+      "path": "markdown/7-juridische-context/7-1-juridisch-kader.md",
+      "sha256": "6dceaa93a940af89f371fa20a5069ca184b1bf9db724f30460cf5315fb4ef7d7"
+    },
+    {
+      "path": "markdown/7-juridische-context/7-2-toelichting-verwerkingsverantwoordelijkheid.md",
+      "sha256": "0c3532d3219b97f97f742f42bf09e2bc6d83221b7809187cc5b0225f93715620"
+    },
+    {
+      "path": "markdown/7-juridische-context/7-3-toepasselijke-normen.md",
+      "sha256": "6057456acbee2a63e020ad6a07c3f69b15627bf2d972156f1098536584800466"
+    },
+    {
+      "path": "markdown/7-juridische-context/7-4-informatiebeveiligingsbeleid.md",
+      "sha256": "fe758c636d9081323c060ab489f3b3a5d487ef604190a1e7c6b4aaa6782d4960"
+    },
+    {
+      "path": "markdown/7-juridische-context.md",
+      "sha256": "a67be0c7cc504d457bcc066900f9404b442947a047df1f9fd825d25e91f0edea"
+    },
+    {
+      "path": "markdown/8-diensten/8-1-toetreden/8-1-1-verkrijgen-verklaring-gtk-beheerder.md",
+      "sha256": "b6cd539dc10552ea910bd42cc92f5a8c52ee05c3c3ba4d2afbd4a3436741ff6b"
+    },
+    {
+      "path": "markdown/8-diensten/8-1-toetreden/8-1-2-verkrijgen-verklaring-twiin-dienstverlener.md",
+      "sha256": "54a5996a04846e079ec37a3bff8e6ed1ee7069364c03949e0620aeb64d12ff30"
+    },
+    {
+      "path": "markdown/8-diensten/8-1-toetreden/8-1-3-toetreden-deelnemer.md",
+      "sha256": "cac7e61284302d2688a4a7f4df0e80e8ab8ea79948e53dfec889d9bb5a60d320"
+    },
+    {
+      "path": "markdown/8-diensten/8-1-toetreden/8-1-4-verkrijgen-verklaring-gtk-leverancier.md",
+      "sha256": "a5399fe9894c973d70e34e8297fa464a527a47ea28adb5cdada5e10c48818201"
+    },
+    {
+      "path": "markdown/8-diensten/8-1-toetreden.md",
+      "sha256": "8804e7bfd351dfcc7518ca9b248405587166fa806dfc9b0861b291f2b8fcd0bd"
+    },
+    {
+      "path": "markdown/8-diensten/8-2-valideren/8-2-1-valideren-twiin-deelnemer.md",
+      "sha256": "b8e23f8baff09b60b9b7c90131ae44b6a2d8bfe5bf81ee27328073ac52f258d8"
+    },
+    {
+      "path": "markdown/8-diensten/8-2-valideren/8-2-2-valideren-gtk.md",
+      "sha256": "769f0a2c0e45dff2c7a48ac7a4242957ad1114f03dd26ac4a334843aa78dd0ec"
+    },
+    {
+      "path": "markdown/8-diensten/8-2-valideren.md",
+      "sha256": "c929bd6a2244c314f3bbcd248561cb7a11a1c1cd4705acf51cafe1e1e15b0679"
+    },
+    {
+      "path": "markdown/8-diensten/8-3-ketenregie/8-3-1-incidentmelding.md",
+      "sha256": "8896d751aa0867debac1c50ef97915524862417111eea271d81dc19caf45aa04"
+    },
+    {
+      "path": "markdown/8-diensten/8-3-ketenregie/pve-ketenregie.md",
+      "sha256": "4a0f9780f165f002ff36a7213c4febff13bf4da0d5fbaecbdd80d1797805578b"
+    },
+    {
+      "path": "markdown/8-diensten/8-3-ketenregie.md",
+      "sha256": "8c187f9c6a26d58128602e9d344e2219a6a53cfa6a081274f2f88b0f2150cf1c"
+    },
+    {
+      "path": "markdown/8-diensten/8-4-handhaving.md",
+      "sha256": "01ee88d0b3673967ef48d653b456a6c14aa3588e6c2338f54994a4f25693dec3"
+    },
+    {
+      "path": "markdown/8-diensten/8-4-risicoanalyse.md",
+      "sha256": "641c382b27c360ffa26d90b5ecbfcb186bdcbf71e3b5667b0efcc49f1f050e00"
+    },
+    {
+      "path": "markdown/8-diensten.md",
+      "sha256": "6f9600393e920898c6c3b03a444018d2b5a56c28b0277316237a6ab853b5a49c"
+    },
+    {
+      "path": "markdown/9-voorwaarden/9-1-voorwaarden-twiin-deelnemer.md",
+      "sha256": "e314d5da089f36f07f377163dabc6cdcf71fda0fa5b40ea7f8465adde4735056"
+    },
+    {
+      "path": "markdown/9-voorwaarden/9-2-voorwaarden-twiin-dienstverlener.md",
+      "sha256": "de9b77d08884fae506c3a9db66b4cb9349c576317474b4a612e605310130f8ef"
+    },
+    {
+      "path": "markdown/9-voorwaarden/9-3-voorwaarden-gtk.md",
+      "sha256": "5704cdc6999f41dac987d3fee50ea90b243e6a4c39b208cb0b51ad4a9f26cc0c"
+    },
+    {
+      "path": "markdown/9-voorwaarden/9-4-voorwaarden-gtk-beheer.md",
+      "sha256": "8739d420c673d700ba01b6207407f060b464cb5c51edae4757ecbe16ab0fd087"
+    },
+    {
+      "path": "markdown/9-voorwaarden.md",
+      "sha256": "9fa103187c998377625ee12683772434faf7c9e2b9a8f6c2b5b0ca28b5c5f59b"
+    },
+    {
+      "path": "markdown/index.md",
+      "sha256": "235c545bfd0e15e805761f96c4563bca6a84c45393fcad7611bbee8d10247381"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek/eisen-gtk/eisen-netwerkbeveiliging.md",
+      "sha256": "c9557ef23ed91328b292f6c5b509f66219c07120d792d0e08bcd3732fd0649e9"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek/eisen-gtk/pve-overige-generieke-functie-eisen-gtk.md",
+      "sha256": "4545269c9325915a76cf41363c1c232f2650d37374c5f68a2132ea13f3aa94ef"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek/eisen-gtk.md",
+      "sha256": "0d29a1c5a30739ed0408e20a4c5df90123281d4eb941d5ff9827bcf7536d66fd"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek/eisen-twiin-deelnemer/pve-netwerkbeveiliging-twiin-deelnemer.md",
+      "sha256": "60e5ccea22fd6b1e9e4e901cc693df95a15ef44d56307e69672f7b4e4efb09b5"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek/eisen-twiin-deelnemer/pve-overige-generieke-functie-eisen-twiin-deelnemer.md",
+      "sha256": "53593a907b5fb48512c390646014ddc77130995c8c5dd0fa0b5c838c532ed42e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek/eisen-twiin-deelnemer.md",
+      "sha256": "b7e1a963f731ca2f36f755b7da5089b813d38057cd4ce5927c1070d4b5e21673"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-generiek.md",
+      "sha256": "441f396fd1bc4bbb99fc045d02b92fcf3137ee2a29cc3ef9c849201dd3bf6d28"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-1-bgz-volume-1-functioneel-overzicht/z1-1-1-uitwisseling-bgz-bij-verwijzing-of-overdrac.md",
+      "sha256": "b33714f28712903faec36f55fdc1bee32d7e94d453cf616e733773ad61c77bc5"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-1-bgz-volume-1-functioneel-overzicht/z1-1-2-opvraging-bgz-bij-eerdere-behandelaar.md",
+      "sha256": "1a2a55e206343847e799f84d12a8567d44aafdca8570a51c18d908312d34db79"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-1-bgz-volume-1-functioneel-overzicht.md",
+      "sha256": "d30faf53afa88dce230f0192e0784b487d78413e7d42773e7fff72fd445e0c9a"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-1-tta-exchanging-bgz-fhir-notified-pull/z1-2-1-1-bgz-data-interactions.md",
+      "sha256": "fc70cdcb03b411046482ddf78c827aae8d83e411afd0363cf1dabc9b59f19f2e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-1-tta-exchanging-bgz-fhir-notified-pull/z1-2-1-2-bgz-authentication-authorization.md",
+      "sha256": "1938e223e1ee8e165a8789eaeaa4a7dcf5911586f83050dcbe57fd1be3ff0341"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-1-tta-exchanging-bgz-fhir-notified-pull.md",
+      "sha256": "843cea6cf2da43320ede158906f3e295d4ce6cf65b9c878260cb2c08bda2b4e0"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-2-tta-retrieving-bgz-fhir-direct-pull.md",
+      "sha256": "9692acf7310f5deaab36f8b1db0cf2a0d3235cfc6d128244a319073bad4ab4da"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-3-tta-retrieving-bgz-soap-indexed-pull.md",
+      "sha256": "6cb7edaa70e114820874a25e7782ec5e8722d9fd1b24c3488fe3d82d4148c98c"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-4-tta-exchanging-bgz-soap-push.md",
+      "sha256": "8f7528092bf49c4c8989d08f7c192b28e33e86e2f20156ad077d312e7d9c8dac"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement.md",
+      "sha256": "1cbab6593885823ff3aa83c462f43c3c8e62fab5de1d4069d3979884539b5447"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-1-twiin-01-send-bgz-notification-task.md",
+      "sha256": "e4807f6ca4f3d6637ff34b17664fba2819e3c78b371fd550135bdf0c0ae3c6f7"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-2-twiin-02-cancel-bgz-notification-task.md",
+      "sha256": "b364bc67f3b8c6bfe409c24c52da6d01cdd98dc08623de1ccd52a4129345d25b"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-3-twiin-03-get-bgz-workflow-task.md",
+      "sha256": "4fee1a669c146fcdcfda1f6e4fb064d115366631648574d87aaf7909c266fcd6"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-4-twiin-04-search-bgz-resource-s.md",
+      "sha256": "f393c54053a9926f218dc0fa75de8eb94816906762491b195664b9ec5ae0141b"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-5-twiin-05-retrieve-bgz-resource.md",
+      "sha256": "ddb006b003d1cc91c234ac33d9f8d6c54bee9f50b6ceff56b2e9b11e8502bdca"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-7-twiin-07-token-request.md",
+      "sha256": "adcd49c01e848e705fd764ae4174e944c4d7c689ec679d5612bfafbbe3076e61"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions.md",
+      "sha256": "3a059e44e829e6651e0b32a747c6cb82633c712f1ef2f4852987c8bd36cdfff1"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-4-bgz-volume-3-content/z1-4-1-bgz-fhir-task-reference-codes.md",
+      "sha256": "ed8e26f66e26650724dc318d239e1dea72edf36415c68530e4a6ea3dc6d2c45c"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-4-bgz-volume-3-content/z1-4-2-bgz-fhir-workflow-task-implementation.md",
+      "sha256": "49b3c1bd43bb612e2c8171c7c88ee60163fd1be3ad2c4eeb140bad1dae09314e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-4-bgz-volume-3-content/z1-4-3-bgz-fhir-examples.md",
+      "sha256": "98fdb8be7b0b8cb28c3f971ea99cd4e4542451ef999bd6724851557f82860680"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-4-bgz-volume-3-content/z1-4-4-bgz-autorisatie.md",
+      "sha256": "92d514af1ddcadd4a7cee302234c37fbce0ef5d2d4425dbb3f08f35dbb3f2a6e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-4-bgz-volume-3-content.md",
+      "sha256": "68d05e3a2df36ddad46a3de6c0faa72f26c938f2013b7ffead5f5c19b52e9691"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-ketentest-eisen.md",
+      "sha256": "695e11c49bd33e485bcdf87b8f7133001fa88e65151aa799958afae62d4897fc"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-netwerkbeveiligingseisen.md",
+      "sha256": "6d775c7d23c4b255b519330a32eca8e26bf0e7b7b4923318209ca7f1fc2e49e5"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-notified-pull-eisen.md",
+      "sha256": "e742a8a60dcaab5956a95bc1497e999ad848fa8ae66486310dbf3e4334e424a1"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-overige-generieke-functie-eisen.md",
+      "sha256": "c59d9f18f187d1384e34a42440f9022d5cb773833b98fb1d04d2e4ca70232266"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-validatie-eisen.md",
+      "sha256": "11e8513fbb357bcf63d91d2bb8c41e7877d8ab4c6027319399a5f85540d06414"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve.md",
+      "sha256": "b02bcbe06130bcb53d6da5b0497f04c56ca3c9dfaabba4d693293e8055c4305e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg.md",
+      "sha256": "ad9a42fc81231029b1f9d9ec2146e38763feafe79b6be79fce157ea215145d84"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-1-bb-volume-1-functioneel-overzicht/z2-1-1-bb-raadplegen-beelden.md",
+      "sha256": "0db19bff1ae31460355b73cf4ba4237bbf8d4d39b5a37e96d64f9b2e39517de4"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-1-bb-volume-1-functioneel-overzicht/z2-1-2-bb-raadplegen-tijdlijn-data.md",
+      "sha256": "d90a5b0c0cc128a202ba75dbca2da52d2311763e7c906965b52bc62fac2fb709"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-1-bb-volume-1-functioneel-overzicht/z2-1-3-bb-raadplegen-verslagen.md",
+      "sha256": "7e0e2eb8793d4cc846397035fce8ecc0e25ac2374a8cfd733eaddf0c9831f6eb"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-1-bb-volume-1-functioneel-overzicht.md",
+      "sha256": "5eb6c0a627097662d8175d7580a280d70fefa99307c8135c1a9f3214679cec6a"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-1-bb-identificatie-en-authenticatie.md",
+      "sha256": "8cb2132a6bef71e7f2a2234701a417917b3de873e5ca571ff51e1a62c241083a"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-2-bb-autorisatie.md",
+      "sha256": "b31ce8456cbd4862454b7f2e7b0381a5eef76424ceda1ccfc3cb133f6b28b720"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-3-bb-toestemming.md",
+      "sha256": "f6614856d0086514c9e6cffc72ebae165bf5952958764e741a7b6e98dc1cc316"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-4-bb-logging.md",
+      "sha256": "9c77a3882d477824bb3dd73b0fec18bf520b80431eddf39068bdb9fd3a99fcc0"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-5-bb-adressering.md",
+      "sha256": "0f720ab96b96b88cf938bbb1647f6249de3e89af1b2b5be499b8c5bd93ccd77b"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-6-bb-lokalisatie.md",
+      "sha256": "8954c43cc47885814a8148f9e16340501e0d2525929f77690065a8755e7f66de"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies/z2-2-7-bb-netwerkbeveiliging.md",
+      "sha256": "ba01730a5277f74152dbcda986ce5665ccc3e2e2afe6ccadc3c54c3782265e39"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-0b-generieke-functies.md",
+      "sha256": "9bb44c3df5cb1aa969f2f1823fd1810f9866789daa8c331be201429744840561"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-2a-twiin-technical-agreement/z2-2-1-bb-indexed-pull.md",
+      "sha256": "e7cf8693d7a09983bfbb1ebf4017522e372344236e42a7deac890b1fe464b3e3"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-2a-twiin-technical-agreement/z2-2-2-bb-push.md",
+      "sha256": "b5b128b7b0fbf92b7efe6ed7fbba11aa0baf4fd36dd746a039f82bc53068904b"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-2a-twiin-technical-agreement.md",
+      "sha256": "7da4ed235589c97f4f389b756cd05b6be86d69b219561be46ced09b9787afad9"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-3-bb-volume-2b-transacties/z2-3-7-bb-ihe-iti-1-maintain-time.md",
+      "sha256": "18dfcc9a813160738ba75e7dfa7da8d8866bcc0c0c8fd4f9355cd3ace156db5c"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-3-bb-volume-2b-transacties/z2-3-7-ihe-iti-20-record-audit-event.md",
+      "sha256": "d1e67fc7ee0a4ec5c439e84e62932429ff6cf1ca31f31936379ca3921ed9248c"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-3-bb-volume-2b-transacties.md",
+      "sha256": "505660065eb548114c686020a146ad68c4d3882e6ec811fa34dde5d1c23fdfd6"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-4-bb-volume-3-content/z2-4-1-bb-metadata/z2-4-1-1-bb-metadata.md",
+      "sha256": "4c21dc7bd02e2d4588584622564c20c7e28f7b6278915bd52f640eb54e69e42e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-4-bb-volume-3-content/z2-4-1-bb-metadata/z2-4-1-2-bb-metadata-radiologisch-verslag.md",
+      "sha256": "b8fc9d9ee6fe4478478c10c1f6c8b6fb48638694ad4de7c1656deada346a8b51"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-4-bb-volume-3-content/z2-4-1-bb-metadata/z2-4-1-3-bb-metadata-beeldvormend-onderzoek-radiol.md",
+      "sha256": "0c0e3354edb9d6c49db524036e2a8b04fbe26d5048b8f61384e6aa40cde6df8f"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-4-bb-volume-3-content/z2-4-1-bb-metadata.md",
+      "sha256": "9292f0adf8098b560662da61aa441b3385204b066e17f2d12314d30d491ef115"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-4-bb-volume-3-content/z2-4-2-bb-autorisatierichtlijn-en-mappingtabel-bee.md",
+      "sha256": "18328ad3175558e72aaff6ce1907f5439fbc6ceb6d02d7c61044754014dc7c9f"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-4-bb-volume-3-content.md",
+      "sha256": "33a4f59ffcc2f6fe440a0598d41fdf824fb116b2372b6249f0a68278a19c1adc"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-5-bb-pve.md",
+      "sha256": "142c6a8864f34741d8681ae9ae5fa3a4f409f133b85bd1f4ef2d783f6bf7c963"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1.md",
+      "sha256": "fe2ce022a1018f7ab2cceacc8f6426d18a6204a908b1fe403617c441d7836b8d"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
+      "sha256": "aeb12160b0c6725ab983de5e656fae1279a6089af2d8e4b32fc1de21602f0dc6"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-1-cor-volume-1-functioneel-overzicht/z3-1-1-uitwisseling-correspondentie-bij-verwijzing.md",
+      "sha256": "f8d97cfc4c537e1d41122eefa1894b7817e8495da7fc4163c4b0b7d5e9e2f510"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-1-cor-volume-1-functioneel-overzicht.md",
+      "sha256": "2fa7958b36b7a61dc73d4445a4ae148c5a9a1ab4b3ce8af8523ae20d90b01221"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.md",
+      "sha256": "3d77c9696019828684a3eed13637686a5f4cb7f8ff0bf1b46a1646358674294e"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-2-cor-authentication-authorization.md",
+      "sha256": "d9bead51192900bd706478507c4bed643b548faddc02d69a6190fccaf84ced94"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti.md",
+      "sha256": "c773e651472a87773594488e95ab3a34822fbdd4a8896400e17a22e9bd82cabb"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-2-cor-correspondence-implementation.md",
+      "sha256": "2475a40286c15194debb50d538bffc8044fb5adc3323f93b2472d830e84467bc"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement.md",
+      "sha256": "965357876d59bca03034318e2779da4b8f86d8dca516043e024151452302d8a6"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-1-twiin-01-send-cor-notification-task.md",
+      "sha256": "f1aa9da856327386e4adcaf880c0a74d97cdfa9216f75f0fb8f1b5bf606d5c55"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.md",
+      "sha256": "0a0a7afc05ead7dbb4bbbda1d4de3c862d5ea1efb6cc4fdf60aca7121be63114"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-3-twiin-03-get-cor-workflow-task.md",
+      "sha256": "98098505a82b0ce1a92070054d5aaf30669c19820e9dd2601f0e70963a7f8f0d"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-4-twiin-04-search-cor-resource-s.md",
+      "sha256": "f862e39503a492cb8f4c3a02fc4a5f42ef760cb5335fe2f9b355c20511ffd328"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-5-twiin-05-retrieve-cor-resource.md",
+      "sha256": "0a6515e15b685b74907c6e824af7b6b643b146e74ba0acd4cf9cdd9befb1e32c"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-7-twiin-07-token-request.md",
+      "sha256": "d8cd5381d723511cf500275528676009880bbf21dcd6d88daf4edfdbefb34988"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties.md",
+      "sha256": "1edc78593bf6d483f9d60613204aaec80789d5dd059a5fc020e2f2967e00e5d7"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-4-cor-volume-3-content.md",
+      "sha256": "5524575db907a569301e4ae0aaeb26a205d84e34d386cf6182dee3df6f30dd12"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t.md",
+      "sha256": "03ccc0a86e35bc14b8315ef811f17c35b67751ea7c85f809ad492c4f23b74785"
+    },
+    {
+      "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen.md",
+      "sha256": "f4b53eea89e53b9b6ba0f43e73565eca3809d057a3ce2b83b28a53d645554880"
+    },
+    {
+      "path": "requirements.ttl",
+      "sha256": "e0f79b926685eca4262a30f4ee8da1c9cd08272de0d845f94647ef062effc188"
+    }
+  ],
+  "websiteRoot": "docs/",
+  "searchIndexPaths": [
+    "docs/search/search_index.json"
+  ],
+  "sourceRoot": "source/",
+  "issuePublication": {
+    "source": "Harvester",
+    "issueCount": 0,
+    "issueIndex": "docs/issues/index.html",
+    "snapshot": "immutable at signature time"
+  }
+}

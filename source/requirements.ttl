@@ -1,0 +1,798 @@
+@prefix rm: <https://researchmaster.example.org/vocab/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ea: <https://researchmaster.example.org/vocab/ea/> .
+
+<urn:researchmaster:twiin:as:req> a rm:SourceCatalog ;
+  dcterms:identifier "Twiin AS REQ" .
+
+<urn:researchmaster:twiin:as:req:TW-F-AD-001> a rm:Requirement ;
+  dcterms:identifier "TW-F-AD-001" ;
+  dcterms:title "Publiceren endpoints voor adresinformatie" ;
+  ea:alias "TW-F-AD-001" ;
+  dcterms:description "De GTK Ontvanger en GTK Verzender MOETEN de technische adressen van het resource-endpoint, het notificatie-endpoint en het token-endpoint kenbaar maken aan de Twiin Beheerorganisatie. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-AU-001> a rm:Requirement ;
+  dcterms:identifier "TW-F-AU-001" ;
+  dcterms:title "Systeem identifiers autorisatie-clients" ;
+  ea:alias "TW-F-AU-001" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN gebruik maken van dezelfde identifiers voor de systemen die opereren als autorisatie-clients (OAuth clients). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-AU-002> a rm:Requirement ;
+  dcterms:identifier "TW-F-AU-002" ;
+  dcterms:title "Systeem identifiers autorisatie-servers" ;
+  ea:alias "TW-F-AU-002" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN gebruik maken van dezelfde identifiers voor de systemen die opereren als autorisatie-servers (authorization server token endpoints). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-AU-003> a rm:Requirement ;
+  dcterms:identifier "TW-F-AU-003" ;
+  dcterms:title "Aanmaken access token request voor resource endpoint" ;
+  ea:alias "TW-F-AU-003" ;
+  dcterms:description "De GTK Ontvanger MOET conform de specificaties een access token request voor toegang tot het resource-endpoint aan kunnen maken en aan GTK Verzender versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-AU-004> a rm:Requirement ;
+  dcterms:identifier "TW-F-AU-004" ;
+  dcterms:title "Aanmaken access token request voor resource endpoint" ;
+  ea:alias "TW-F-AU-004" ;
+  dcterms:description "GTK Verzender MOET conform de specificaties een access token request van GTK Ontvanger voor toegang tot het resource server endpoint af kunnen handelen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-IA-001> a rm:Requirement ;
+  dcterms:identifier "TW-F-IA-001" ;
+  dcterms:title "Identificatie op basis van uniek ID" ;
+  ea:alias "TW-F-IA-001" ;
+  dcterms:description "Zorgverleners MOETEN geïdentificeerd worden op basis van een uniek ID. Dit is een UZI of een ander uniek tot één persoon te herleiden nummer. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-IA-002> a rm:Requirement ;
+  dcterms:identifier "TW-F-IA-002" ;
+  dcterms:title "Authenticatie op eIDAS-niveau hoog" ;
+  ea:alias "TW-F-IA-002" ;
+  dcterms:description "Zorgverlener/gebruiker (van het GTK) ZOUDEN (lokaal) geauthentiseerd MOETEN worden op eIDAS-niveau hoog ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-IA-003> a rm:Requirement ;
+  dcterms:identifier "TW-F-IA-003" ;
+  dcterms:title "Opzoekbaar maken publieke sleutel gebruikt voor ondertekening" ;
+  ea:alias "TW-F-IA-003" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN de publieke sleutel(s) die zij gebruiken voor de ondertekening van JWT’s via `kid` opzoekbaar maken voor GTK Ontvanger. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-IA-004> a rm:Requirement ;
+  dcterms:identifier "TW-F-IA-004" ;
+  dcterms:title "Aanmaken client assertion" ;
+  ea:alias "TW-F-IA-004" ;
+  dcterms:description "GTK Verzender MOET een client assertion in de vorm van een `authentication_grant` kunnen aanmaken die voldoet aan de specificaties ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-IA-005> a rm:Requirement ;
+  dcterms:identifier "TW-F-IA-005" ;
+  dcterms:title "Identifiers GTK" ;
+  ea:alias "TW-F-IA-005" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN gebruik maken van dezelfde identifiers voor de systemen die opereren als autorisatie-servers (authorization server token endpoints) ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-LO-001> a rm:Requirement ;
+  dcterms:identifier "TW-F-LO-001" ;
+  dcterms:title "Loggen berichtuitwisseling" ;
+  ea:alias "TW-F-LO-001" ;
+  dcterms:description "Het GTK MOET alle berichtuitwisseling met andere GTK’s loggen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-LO-002> a rm:Requirement ;
+  dcterms:identifier "TW-F-LO-002" ;
+  dcterms:title "Loggegevens uitwisselen" ;
+  ea:alias "TW-F-LO-002" ;
+  dcterms:description "Het GTK MOET loggegevens over uitwisselingen met andere GTK's kunnen aanleveren aan die GTK's. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-001> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-001" ;
+  dcterms:title "Threat intelligence program" ;
+  ea:alias "TW-F-NB-001" ;
+  dcterms:description "Het is AANBEVOLEN om een centraal loket in voor cybersecurityincidenten in te richten met een major impact voor alle Twiin Deelnemers. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-002> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-002" ;
+  dcterms:title "ICT-gereedheid voor bedrijfscontinuïteit" ;
+  ea:alias "TW-F-NB-002" ;
+  dcterms:description "De Twiin Deelnemer MOET ICT-gereedheid voor bedrijfscontinuïteit hebben geborgd. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-003> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-003" ;
+  dcterms:title "Contractuele afspraken" ;
+  ea:alias "TW-F-NB-003" ;
+  dcterms:description "De Twiin Deelnemer MOET het volgende contractueel vastleggen met haar leveranciers: ;     Afspraken over handelen bij cyberaanval ;     Clausules bij overname ;     Duidelijke afspraken over de dienstverlening ;     SLA afspraken (uptime, RPO/RTO) ;     Afspraken over datasoevereiniteit ;     Afspraken over een exit strategie (zie ook M103) ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-005> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-005" ;
+  dcterms:title "Multi-factor authentication" ;
+  ea:alias "TW-F-NB-005" ;
+  dcterms:description "Alle systemen MOETEN met Multi Factor Authentication (MFA) beveiligd zijn. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-006> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-006" ;
+  dcterms:title "Proactieve maatregelen" ;
+  ea:alias "TW-F-NB-006" ;
+  dcterms:description "De Twiin Deelnemer MOET een proactief beveiligingsbeleid voeren waarin de volgende eisen zijn opgenomen: ;     Systemen worden jaarlijks gepentest met opvolging van de aanbevelingen. ;     Gebruikers en beheerders krijgen periodieke awareness training. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-007> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-007" ;
+  dcterms:title "Data Loss Prevention" ;
+  ea:alias "TW-F-NB-007" ;
+  dcterms:description "Het is AANBEVOLEN om een Data Loss Prevention (DLP) tool uit te rollen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-008> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-008" ;
+  dcterms:title "Awareness" ;
+  ea:alias "TW-F-NB-008" ;
+  dcterms:description "Het is AANBEVOLEN om jaarlijks een awareness campagne te organiseren. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-009> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-009" ;
+  dcterms:title "Beperk web-based content" ;
+  ea:alias "TW-F-NB-009" ;
+  dcterms:description "Toegang tot web-based content en systeemuitwisseling via webapplicaties MOET beschermd worden met de volgende maatregelen:Gebruik een Web Application Firewall (WAF) om inkomend en uitgaand webverkeer te inspecteren en aanvallen op webapplicaties te detecteren en blokkerenFilter en monitor HTTP(S)-verkeer op verdachte patronen, reputatie en ongeautoriseerde contentBlokkeer onveilige website bij de gateway (proxy). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-010> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-010" ;
+  dcterms:title "Scannen van kwetsbaarheden" ;
+  ea:alias "TW-F-NB-010" ;
+  dcterms:description "De Twiin Deelnemer en GTK Leverancier MOETEN een periodiek controleproces hebben m.b.t. reguliere scans van protocolstacks en m.b.t. encryptie, om vast te stellen dat systemen en protocolconfiguraties voldoen aan het Twiin Afsprakenstelsel. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-011> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-011" ;
+  dcterms:title "High-availability" ;
+  ea:alias "TW-F-NB-011" ;
+  dcterms:description "De GTK Leverancier MOET door toepassing van voldoende beschikbaarheidsmaatregelen voor een beschikbaarheid zorgen die past bij de behoefte van de bediende zorgaanbieders, daarbij met name redundantie van systemen en datacenters meegewogen wordt. Per toepassing is er dan een gespecificeerde eis. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-012> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-012" ;
+  dcterms:title "Veilig software ontwikkelen" ;
+  ea:alias "TW-F-NB-012" ;
+  dcterms:description "De GTK Leverancier MOET een security-by-default ontwikkelmethodiek gebruiken conform internationaal erkende best practices. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-013> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-013" ;
+  dcterms:title "Account management" ;
+  ea:alias "TW-F-NB-013" ;
+  dcterms:description "De GTK Leverancier MOET beleid voor accountbeheer hebben met de volgende eisen: ;     Accounts worden centraal beheerd ;     Password policies zijn toegepast ;     Multifactor authentication voor alle beheeraccounts zijn toegepast ;     Principe Least Privilege voor alle accounts is gehanteerd ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-014> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-014" ;
+  dcterms:title "TLS inspectie" ;
+  ea:alias "TW-F-NB-014" ;
+  dcterms:description "TLS netwerkverkeer tussen GTK's MOET voldoen aan de volgende eisen: ;     Aansluiten van alle componenten aan SIEM ;     Inspecteer traffic ahv \"Use cases\" ;     Gebruik uitsluitend PKIO-certificaten ;     Gebruik CAA DNS-records ;     Maak allow-list naar GTK's, op basis van certificaten ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-015> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-015" ;
+  dcterms:title "Beperk rechten bestanden en mappen" ;
+  ea:alias "TW-F-NB-015" ;
+  dcterms:description "Het principe \"least-privilege\" permissie MOET toegepast worden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-016> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-016" ;
+  dcterms:title "Beperk rechten Windows register" ;
+  ea:alias "TW-F-NB-016" ;
+  dcterms:description "Het register van Windows systemen MOET beveiligd zijn tegen ongeoorloofde wijzigingen met ten minste de volgende maatregelen: ;     Forceer register permissie via Group Policies ;     Monitor gevoelige registry keys (met een SIEM oplossing of via de eventlog). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-017> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-017" ;
+  dcterms:title "Accounts met verhoogde rechten" ;
+  ea:alias "TW-F-NB-017" ;
+  dcterms:description "Accounts met verhoogde rechten MOETEN beveiligd zijn met ten minste tweefactorauthenticatie. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-018> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-018" ;
+  dcterms:title "Wachtwoordbeleid" ;
+  ea:alias "TW-F-NB-018" ;
+  dcterms:description "Een GTK ZOU password policies MOETEN hebben voor complexiteit, uniciteit en geldigheidsduur. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-019> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-019" ;
+  dcterms:title "Operating System configuratie" ;
+  ea:alias "TW-F-NB-019" ;
+  dcterms:description "Alle systemen MOETEN gehardened zijn volgens een industriestandaard zoals CIS, STIG, Microsoft Security Baseline en afwijkingen MOETEN vastgelegd zijn. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-020> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-020" ;
+  dcterms:title "Remote data opslag" ;
+  ea:alias "TW-F-NB-020" ;
+  dcterms:description "Logdata MOET centraal en buiten het netwerkcomponent/server opgeslagen worden op zodanige wijze op dat deze niet door (de beheerders van) de componenten waaruit deze afkomstig is, gewijzigd kan worden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-021> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-021" ;
+  dcterms:title "Netwerk segmentatie" ;
+  ea:alias "TW-F-NB-021" ;
+  dcterms:description "Netwerk segmentatie MOET toegepast zijn waarbij de volgende eisen zijn meegenomen: ;     Internet-facing netwerkcomponenten staan in een DMZ ;     Netwerkzones zijn logisch gescheiden door firewalls ;     ACLs hebben \"deny by default\" policies ;     Isoleer zoveel mogelijk datastromen ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-022> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-022" ;
+  dcterms:title "Netwerk intrusie detectie" ;
+  ea:alias "TW-F-NB-022" ;
+  dcterms:description "Intrusion detectie signatures MOETEN gebruikt worden om ongewenst verkeer te detecteren. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-023> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-023" ;
+  dcterms:title "Beperk toegang tot netwerk resources" ;
+  ea:alias "TW-F-NB-023" ;
+  dcterms:description "Alle open poorten die niet voor het Veilig Netwerk noodzakelijk zijn MOETEN gefilterd worden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-024> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-024" ;
+  dcterms:title "Accountbeleid" ;
+  ea:alias "TW-F-NB-024" ;
+  dcterms:description "Er MOET beleid voor accountgebruik zijn dat helpt ongeautoriseerde toegang te beperken door regels te configureren en af te dwingen die bepalen hoe en wanneer accounts gebruikt mogen worden. Deze beleidsregels omvatten onder andere het afdwingen van accountvergrendeling, het beperken van inlogtijden en het instellen van time-outs bij inactiviteit. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-025> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-025" ;
+  dcterms:title "Filter netwerk verkeer" ;
+  ea:alias "TW-F-NB-025" ;
+  dcterms:description "Het netwerkverkeer tussen de GTK's MOET gefilterd worden met de volgende eisen: ;     Sta alleen inkomend/uitgaand verkeer van/naar bekende GTK's toe ;     Zorg dat alle gepubliceerde DNS-records met relevantie voor Veilig Netwerk DNSSEC-ondertekend en valideerbaar zijn ;     DNS clients checken valideren DNSSEC. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-026> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-026" ;
+  dcterms:title "Beperk uitvoerbare bestanden" ;
+  ea:alias "TW-F-NB-026" ;
+  dcterms:description "Het uitvoeren van ongeautoriseerde of malicious code MOET worden tegengegaan door: ;     Alleen toegestane applicaties en scripts toe te staan voor uitvoering; ;     Pogingen om deze beperking te omzeilen te monitoren. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-027> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-027" ;
+  dcterms:title "Beperk verdacht gedrag van software" ;
+  ea:alias "TW-F-NB-027" ;
+  dcterms:description "Attack Surface Reduction (ASR) rules MOETEN op Windows servers geactiveerd zijn. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-028> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-028" ;
+  dcterms:title "Versleutel vertrouwelijke informatie" ;
+  ea:alias "TW-F-NB-028" ;
+  dcterms:description "Gevoelige informatie MOET versleuteld worden via kanaalversleuteling conform de eisen in 10.1.12 ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-029> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-029" ;
+  dcterms:title "Onnodige software" ;
+  ea:alias "TW-F-NB-029" ;
+  dcterms:description "Er MOET beleid zijn waar mee men software of functies identificeert die niet langer nodig zijn of die misbruikt kunnen worden, en ervoor zorgt dat ze worden verwijderd of correct worden uitgeschakeld. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-030> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-030" ;
+  dcterms:title "Credential bescherming" ;
+  ea:alias "TW-F-NB-030" ;
+  dcterms:description "Credentials MOETEN beschermd zijn door op Windows systemen Credential Guard te activeren en cached credentials uit te zetten. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-031> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-031" ;
+  dcterms:title "Digitale ondertekening software" ;
+  ea:alias "TW-F-NB-031" ;
+  dcterms:description "Geïnstalleerde software MOET digitaal ondertekend zijn. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-032> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-032" ;
+  dcterms:title "Veilig opstarten systemen" ;
+  ea:alias "TW-F-NB-032" ;
+  dcterms:description "Systemen ZOUDEN zodanig MOETEN worden geconfigureerd en beheerd dat de integriteit van het opstartproces wordt gewaarborgd. Vanuit een dergelijk beleid ZOU de volledige opstartketen - inclusief firmware, bootloader, besturingssysteem en kritieke systeemcomponenten - MOETEN worden beschermd tegen ongeautoriseerde wijzigingen. Deze eis is van toepassing bij zowel fysieke systemen als gevirtualiseerde omgevingen (zoals virtual machines, hypervisors en cloud-infrastructuren) indien de partijen hier zelf controle over hebben. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-033> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-033" ;
+  dcterms:title "Auditlogging" ;
+  ea:alias "TW-F-NB-033" ;
+  dcterms:description "Logging MOET NEN7513 compliant zijn. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-034> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-034" ;
+  dcterms:title "Applicatie isolatie en sandboxing" ;
+  ea:alias "TW-F-NB-034" ;
+  dcterms:description "High-risk applicaties MOETEN in een omgeving draaien, die gescheiden is van andere omgevingen (door virtualisatie, containers of dedicated server). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-035> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-035" ;
+  dcterms:title "Antivirus en antimalware" ;
+  ea:alias "TW-F-NB-035" ;
+  dcterms:description "Alle componenten MOETEN een moderne EDR/XDR tool met gecentraliseerd beheer hebben draaien waarbij de logging/alerts uit deze tooling actief worden bekeken en opgevolgd. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-036> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-036" ;
+  dcterms:title "Exploit bescherming" ;
+  ea:alias "TW-F-NB-036" ;
+  dcterms:description "Er MOETEN maatregelen geïmplementeerd zijn om software exploits te detecteren, blokkeren en mitigeren zoals Data Execution Prevention (DEP) en Address Space Layout Randomization (ASLR) op Windows systemen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-037> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-037" ;
+  dcterms:title "Update software" ;
+  ea:alias "TW-F-NB-037" ;
+  dcterms:description "Systemen MOETEN tijdig worden bijgewerkt om bescherming te bieden tegen bekende kwetsbaarheden door het toepassen van patches en updates die door leveranciers worden uitgebracht. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-038> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-038" ;
+  dcterms:title "User Account Control" ;
+  ea:alias "TW-F-NB-038" ;
+  dcterms:description "De rechten van User accounts MOETEN beperkt zijn zodanig dat het Operating Systeem niet gewijzigd kan worden: ;     Activeer user account control (UAC) op Windows ;     Onder Linux wordt het werken onder root geminimaliseerd door het account root niet in te zetten voor reguliere werkzaamheden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-039> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-039" ;
+  dcterms:title "Data-backup" ;
+  ea:alias "TW-F-NB-039" ;
+  dcterms:description "Het backup-beleid ZOU de volgende eisen MOETEN bevattten: ;     Alle data (inclusief logging) en configuratie worden gebackupt ;     Backups worden dagelijks gecontroleerd of deze geslaagd zijn ;     Backups worden tenminste 2x per jaar getest ;     Backups worden Offsite bewaard ;     Backups worden versleuteld (AES-256) opgeslagen ;     Encryptie wordt toegepast voor transport ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-040> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-040" ;
+  dcterms:title "Software configuratie" ;
+  ea:alias "TW-F-NB-040" ;
+  dcterms:description "Het beleid rondom software MOET de volgende eisen bevatten: ;     Software wordt via een configuration management tool geïnstalleerd en geconfigureerd ;     Software wordt regelmatig gecheckt op kwetsbaarheden ;     Van alle geïnstalleerde software is een Software Bill of Material (SBOM) beschikbaar. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-042> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-042" ;
+  dcterms:title "Authenticeren met PKI" ;
+  ea:alias "TW-F-NB-042" ;
+  dcterms:description "Om zich te kunnen authenticeren, MOETEN alle systemen betrokken bij transacties in het kader van Twiin een geldig PKIo-certificaat overleggen. Gebruikte PKIo-certificaten dienen te zijn uitgegeven onder de CA “Staat der Nederlanden Private Services CA – G1”. Deze omvatten: ;     UZI-servercertificaat of ;     PKIoverheid Private Services CA – G1 certificate ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-043> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-043" ;
+  dcterms:title "mTLS" ;
+  ea:alias "TW-F-NB-043" ;
+  dcterms:description "Alle transacties in het kader van Twiin MOETEN zijn beveiligd met Mutual Transport Layer Security (mTLS). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-044> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-044" ;
+  dcterms:title "Volgen TLS-richtlijnen NCSC" ;
+  ea:alias "TW-F-NB-044" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger maken gebruik van TLS versies en -algoritmen die zijn geclassificeerd als beveiligingsniveau \"goed\" in de ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS), 2025-5 van het NCSC. ;   Zij MOETEN gebruik maken van de volgende cryptografische algoritmes: ;     Certificate Verification: ECDSA, RSA en EdDSA* ;     Key exchange: ECDHE* is afgewaardeerd van goed naar voldoende. Met X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024 zijn er alternatieven, maar deze algoritmes zijn (relatief) nieuw en maken nog geen deel uit van de TLS standaarden. ECDHE moet daarom nog gebruikt worden. ;     Bulk encryption: AES-256-GCM of ChaCha20-Poly1305 ;     Hash functions: SHA-512 of SHA-384 of SHA-256 ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-045> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-045" ;
+  dcterms:title "Versleuteling volgens TLS" ;
+  ea:alias "TW-F-NB-045" ;
+  dcterms:description "Transacties MOETEN in het kader van Twiin worden versleuteld volgens TLS, zoals bedoeld in eis TW-F-NB-043. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-046> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-046" ;
+  dcterms:title "Controleren geldigheid TLS-certificaat" ;
+  ea:alias "TW-F-NB-046" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN minimaal ieder uur door middel van CRL of OCSP de geldigheid van de certificaten van systemen waarmee transacties plaatsvinden controleren. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-047> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-047" ;
+  dcterms:title "CPS van het UZI-register" ;
+  ea:alias "TW-F-NB-047" ;
+  dcterms:description "Systemen die de geldigheid van het UZI-servercertificaat van de andere Systemen dienen te controleren, ZOUDEN MOETEN voldoen aan de verplichting van het Certification Practice Statement (CPS) UZI-register. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-048> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-048" ;
+  dcterms:title "CPS van PKIo" ;
+  ea:alias "TW-F-NB-048" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN de geldigheid van een PKIo-servercertficaat controleren op basis van de afspraken in het Certification Practice Statement (CPS) PKIoverheid. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-049> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-049" ;
+  dcterms:title "Gebruik CRL of OSCP" ;
+  ea:alias "TW-F-NB-049" ;
+  dcterms:description "Systemen die de geldigheid van het PKIo-servercertificaat van de andere Systemen dienen te controleren, MOETEN dit volgens van de meest recent gepubliceerde Certificaten Revocatie Lijst (CRL) of via het Online Certificate Status Protocol (OCSP), minimaal ieder uur, doen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-050> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-050" ;
+  dcterms:title "Ondertekening volgens DNSSEC" ;
+  ea:alias "TW-F-NB-050" ;
+  dcterms:description "GTK's in hun rol als DNS Server MOETEN er voor zorgen dat de name records behorende bij de hostnames van GTK’en zijn ondertekend volgens DNSSEC. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-051> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-051" ;
+  dcterms:title "Controleren ondertekenning DNSSEC" ;
+  ea:alias "TW-F-NB-051" ;
+  dcterms:description "Elk GTK, in zijn rol als DNS resolver in het Domain Name System, MOET controleren of de ontvangen name records zijn voorzien van ondertekening volgens DNSSEC en valideert deze volgens DNSSEC. Indien deze controle en validatie niet beide slagen, ziet hij af van verbinding met de betreffende hostname. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-NB-053> a rm:Requirement ;
+  dcterms:identifier "TW-F-NB-053" ;
+  dcterms:title "Beveiliging van beheeraccounts" ;
+  ea:alias "TW-F-NB-053" ;
+  dcterms:description "Beheeraccounts ZOUDEN met de volgende maatregelen beveiligd MOETEN worden: - Auditlogging - Just-In-Time access - 4-ogen principe bij changes - Zorg ervoor dat beheerders van een GTK geen onopgemerkte ongeoorloofde toegang tot zorgdata kunnen verschaffen of hebben en monitor hierop. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-F-T-001> a rm:Requirement ;
+  dcterms:identifier "TW-F-T-001" ;
+  dcterms:title "Aansluiting op Mitz" ;
+  ea:alias "TW-F-T-001" ;
+  dcterms:description "Een GTK ZOU een aansluiting op Mitz MOETEN hebben. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-001> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-001" ;
+  dcterms:title "Aanbieden notificatie-endpoint" ;
+  ea:alias "TW-P-NP-001" ;
+  dcterms:description "De GTK Ontvanger MOET een notificatie-endpoint aanbieden aan de GTK Verzender. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-002> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-002" ;
+  dcterms:title "Aanbieden resource-endpoint" ;
+  ea:alias "TW-P-NP-002" ;
+  dcterms:description "De GTK Verzender MOET een resource-endpoint aanbieden aan GTK Ontvanger. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-003> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-003" ;
+  dcterms:title "Aanbieden token-endpoint" ;
+  ea:alias "TW-P-NP-003" ;
+  dcterms:description "De GTK Verzender en de GTK Ontvanger MOETEN een token-endpoint aan elkaar aanbieden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-004> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-004" ;
+  dcterms:title "Aanmaken authorization_base" ;
+  ea:alias "TW-P-NP-004" ;
+  dcterms:description "De GTK Verzender MOET een digitale representatie van de in de context van een verwijzing veronderstelde toestemming aan kunnen maken (`authorization_base`). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-005> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-005" ;
+  dcterms:title "Aanmaken autorization_grant" ;
+  ea:alias "TW-P-NP-005" ;
+  dcterms:description "De GTK Verzender en GTK Ontvanger MOET een `authorization_grant` aan kunnen maken die voldoet aan de specificaties. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-006> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-006" ;
+  dcterms:title "Aanmaken access token request voor notification-endpoint" ;
+  ea:alias "TW-P-NP-006" ;
+  dcterms:description "De GTK Verzender MOET conform de specificaties een accestoken-request voor toegang tot het notificatie-endpoint aan kunnen maken en aan GTK Ontvanger versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-007> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-007" ;
+  dcterms:title "Gelijke waardes in authentication_grant en access token request" ;
+  ea:alias "TW-P-NP-007" ;
+  dcterms:description "De GTK Verzender en GTK Ontvanger MOETEN ervoor zorgen dat het veld `sub` in de `authentication_grant` en het veld `client_id` in het access token request dezelfde waarde bevatten. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-008> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-008" ;
+  dcterms:title "Afhandelen access token request voor notification server endpoint" ;
+  ea:alias "TW-P-NP-008" ;
+  dcterms:description "De GTK Ontvanger MOET in staat zijn om conform de specificaties een accestoken-request van GTK Verzender voor toegang tot het notificatie server endpoint af te handelen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-009> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-009" ;
+  dcterms:title "Controleren autorization_base" ;
+  ea:alias "TW-P-NP-009" ;
+  dcterms:description "De GTK Verzender MOET controleren of de grondslag (`authorization_base`) waarmee de GTK Ontvanger een verzoek doet daadwerkelijk is uitgegeven (aan de GTK Ontvanger). ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-010> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-010" ;
+  dcterms:title "Aanmaken Workflow-Taks" ;
+  ea:alias "TW-P-NP-010" ;
+  dcterms:description "De GTK Verzender MOET een Workflow-Task aan kunnen maken indien verzender geen Workflow-Task stuurt als payload van de Notification-Task. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-011> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-011" ;
+  dcterms:title "Versturen notificatie-create-request" ;
+  ea:alias "TW-P-NP-011" ;
+  dcterms:description "GTK Verzender MOET een notificatie-create-request kunnen versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-012> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-012" ;
+  dcterms:title "Afhandelen notificatie-create-request" ;
+  ea:alias "TW-P-NP-012" ;
+  dcterms:description "De GTK Ontvanger MOET een binnenkomend notificatie-create-request kunnen afhandelen en een passende response te versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-013> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-013" ;
+  dcterms:title "Versturen notificatie-create-request bij updates" ;
+  ea:alias "TW-P-NP-013" ;
+  dcterms:description "De GTK Verzender MOET een notificatie-create-request kunnen versturen wanneer de dataset van de verwijzing is geüpdatet. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-014> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-014" ;
+  dcterms:title "Afhandelen notificatie-create-request bij updates" ;
+  ea:alias "TW-P-NP-014" ;
+  dcterms:description "De GTK Ontvanger MOET in staat zijn om een naar aanleiding van een geüpdatete dataset binnenkomend notificatie-create-request af te kunnen handelen en een passende response te versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-015> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-015" ;
+  dcterms:title "Versturen annulering" ;
+  ea:alias "TW-P-NP-015" ;
+  dcterms:description "De GTK Verzender MAG een notificatie-update-request versturen wanneer GTK Verzender de notificatie wil annuleren of intrekken. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-016> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-016" ;
+  dcterms:title "Afhandeling annulering" ;
+  ea:alias "TW-P-NP-016" ;
+  dcterms:description "GTK Ontvanger MOET een binnenkomend notificatie-update-request kunnen afhandelen en een passende response versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-017> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-017" ;
+  dcterms:title "Uitvoeren read-operaties" ;
+  ea:alias "TW-P-NP-017" ;
+  dcterms:description "De GTK Ontvanger MOET een read-operaties uit de notificatie-taak uit kunnen voeren op het resource-endpoint van GTK Verzender. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-018> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-018" ;
+  dcterms:title "Afhandelen read-requests" ;
+  ea:alias "TW-P-NP-018" ;
+  dcterms:description "GTK Verzender MOET een binnenkomende read-requests af kunnen handelen en een passende response versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-019> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-019" ;
+  dcterms:title "Uitvoeren search-operaties resource-endpoint" ;
+  ea:alias "TW-P-NP-019" ;
+  dcterms:description "GTK Ontvanger MOET search-operaties uit de notificatie-taak uit kunnen voeren op het resource-endpoint van GTK Verzender. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-020> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-020" ;
+  dcterms:title "Afhandelen search-requests resource-endpoint" ;
+  ea:alias "TW-P-NP-020" ;
+  dcterms:description "GTK Verzender MOET binnenkomende search-requests af kunnen handelen en een passende response versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-021> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-021" ;
+  dcterms:title "Uitvoeren read-operatie ophalen workflow-task" ;
+  ea:alias "TW-P-NP-021" ;
+  dcterms:description "De GTK Ontvanger MOET een read-operatie voor het ophalen van de Workflow-task uit kunnen voeren op het resource-endpoint van GTK Verzender. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-022> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-022" ;
+  dcterms:title "Afhandelen read-operatie workflow-task" ;
+  ea:alias "TW-P-NP-022" ;
+  dcterms:description "De GTK Verzender MOET een binnenkomende read-request op de workflow-task af kunnen handelen en een passende response versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-023> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-023" ;
+  dcterms:title "Uitvoeren read-operatie uit workflow-task" ;
+  ea:alias "TW-P-NP-023" ;
+  dcterms:description "GTK Ontvanger MOET read-operaties uit de workflow-taak uit kunnen voeren op het resource-endpoint van GTK Verzender. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-024> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-024" ;
+  dcterms:title "Afhandelen read-request" ;
+  ea:alias "TW-P-NP-024" ;
+  dcterms:description "GTK Verzender MOET binnenkomende read-requests af kunnen handelen en een passende response versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-025> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-025" ;
+  dcterms:title "Uitvoeren search-operaties op resource-endpoint" ;
+  ea:alias "TW-P-NP-025" ;
+  dcterms:description "GTK Ontvanger MOET search-operaties uit de workflow-taak uit kunnen voeren op het resource-endpoint van GTK Verzender. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-P-NP-026> a rm:Requirement ;
+  dcterms:identifier "TW-P-NP-026" ;
+  dcterms:title "Afhandelen search-operaties op resource-endpoint" ;
+  ea:alias "TW-P-NP-026" ;
+  dcterms:description "GTK Verzender MOET binnenkomende search-requests af kunnen handelen en een passende response versturen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-001> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-001" ;
+  dcterms:title "Toepassing autorisatierichtlijn BgZ" ;
+  ea:alias "TW-T-BgZ-001" ;
+  dcterms:description "GTK Verzender MOET borgen dat de autorisatierichtlijn BgZ is toegepast. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-002> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-002" ;
+  dcterms:title "Access policy en autorisatiematrix" ;
+  ea:alias "TW-T-BgZ-002" ;
+  dcterms:description "GTK Verzender heeft het afgesproken access policy geïmplementeerd bij het verzenden van een notificatie.GTK Verzender MAG door gebruikers met de in de autorisatiematrix opgesomde rollen een BgZ laten verzenden ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-003> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-003" ;
+  dcterms:title "Workflow-task aanmaken" ;
+  ea:alias "TW-T-BgZ-003" ;
+  dcterms:description "GTK Verzender MOET een Workflow-task aanmaken die voldoet aan de BgZ FHIR Workflow Task implementation. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-005> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-005" ;
+  dcterms:title "Notificatie-task aanmaken" ;
+  ea:alias "TW-T-BgZ-005" ;
+  dcterms:description "GTK Verzender MOET een Notificatie-task aanmaken die voldoet aan het afgesproken profiel. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-006> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-006" ;
+  dcterms:title "Notificatie-task interpreteren" ;
+  ea:alias "TW-T-BgZ-006" ;
+  dcterms:description "GTK Ontvanger MOET een Notificatie-task die voldoet aan het afgesproken profiel kunnen interpreteren. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-007> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-007" ;
+  dcterms:title "FHIR-resources volgens BgZ beschikbaarstellen" ;
+  ea:alias "TW-T-BgZ-007" ;
+  dcterms:description "GTK Verzender MOET FHIR-resources conform de implementation guide van de informatiestandaard BgZ beschikbaar kunnen stellen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-009> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-009" ;
+  dcterms:title "Correspondentie beschikbaarstellen" ;
+  ea:alias "TW-T-BgZ-009" ;
+  dcterms:description "GTK Verzender MOET correspondentie/ niet-discrete data conform Z3 \\| COR: Implementatiewijzer Correspondentie beschikbaar kunnen stellen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-012> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-012" ;
+  dcterms:title "Send Notification parameters" ;
+  ea:alias "TW-T-BgZ-012" ;
+  dcterms:description "Een GTK Verzender MOET, indien de beoogde GTK Ontvanger dit vereist, de definitionReference in de Send Notification vullen met de daardoor aangeleverde parameters ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-013> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-013" ;
+  dcterms:title "Beschikbaarheid GTK en systemen achter GTK" ;
+  ea:alias "TW-T-BgZ-013" ;
+  dcterms:description "Het GTK en systemen ‘achter het GTK’ MOETEN ieder een beschikbaarheid van minimaal 99,5% te hebben. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-014> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-014" ;
+  dcterms:title "Informatie beschikbaarstellen conform BgZ-specificatie" ;
+  ea:alias "TW-T-BgZ-014" ;
+  dcterms:description "GTK Verzender MOET informatie beschikbaar stellen conform de BgZ-specificatie op basis van zibs versie 2017. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-015> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-015" ;
+  dcterms:title "Informatie opvragen conform BgZ-specificatie" ;
+  ea:alias "TW-T-BgZ-015" ;
+  dcterms:description "GTK Ontvanger MOET informatie kunnen opvragen die voldoet aan de BgZ specificatie op basis van zibs versie 2017. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-016> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-016" ;
+  dcterms:title "Gegevens vastleggen als zibs" ;
+  ea:alias "TW-T-BgZ-016" ;
+  dcterms:description "Voor het vastleggend systeem 'achter' de GTK Verzender geldt: Het EPD MOET nieuwe gegevens, die vastgelegd worden als gevolg van een behandeling in de eigen instelling, vastleggen als zibs voor zover de gegevens onderdeel kunnen zijn van een later aan te maken BgZ. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-017> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-017" ;
+  dcterms:title "Vastgelegde gegevens voorzien van metagegevens" ;
+  ea:alias "TW-T-BgZ-017" ;
+  dcterms:description "Voor het vastleggend systeem 'achter' de GTK Verzender geldt: Het EPD MOET nieuwe gegevens die vastgelegd worden als zibs voorzien van metagegevens. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-018> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-018" ;
+  dcterms:title "BgZ kunnen versturen" ;
+  ea:alias "TW-T-BgZ-018" ;
+  dcterms:description "GTK Verzender MOET een BgZ kunnen sturen bij verwijzing naar een andere zorginstelling of zorgverlener. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-019> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-019" ;
+  dcterms:title "Verwijsbrief kunnen versturen" ;
+  ea:alias "TW-T-BgZ-019" ;
+  dcterms:description "GTK Verzender MOET een verwijsbrief in document-formaat kunnen sturen bij verwijzing naar een andere zorginstelling of zorgverlener. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-020> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-020" ;
+  dcterms:title "Zorginstelling kunnen kiezen bij verwijzing" ;
+  ea:alias "TW-T-BgZ-020" ;
+  dcterms:description "Een Verwijzer (zorgverlener) MOET een andere zorginstelling kunnen kiezen om een BgZ mee te delen, met eventueel specialisme. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-021> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-021" ;
+  dcterms:title "BgZ beschikbaarstellen bij opvraging" ;
+  ea:alias "TW-T-BgZ-021" ;
+  dcterms:description "GTK Verzender als beantwoorder MOET de mogelijkheid bieden om op een opvraging een BgZ beschikbaar te stellen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-022> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-022" ;
+  dcterms:title "Toevoegen metagegevens bij EPD" ;
+  ea:alias "TW-T-BgZ-022" ;
+  dcterms:description "Voor het vastleggend systeem 'achter' de GTK Verzender geldt: Een EPD MOET metagegevens toevoegen aan een BgZ. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-023> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-023" ;
+  dcterms:title "Beschrijven van ondersteuning zib-secties" ;
+  ea:alias "TW-T-BgZ-023" ;
+  dcterms:description "GTK Verzender en GTK Ontvanger MOETEN beschrijven welke secties en welke zibs van de BgZ wel en niet ondersteund worden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-024> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-024" ;
+  dcterms:title "Metagegevens meezenden" ;
+  ea:alias "TW-T-BgZ-024" ;
+  dcterms:description "GTK Verzender MOET, wanneer een gegevenselement van elders betrokken is en er zijn metagegevens op zib-niveau opgeslagen, deze metagegevens mee zenden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-025> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-025" ;
+  dcterms:title "Andere gegevens niet meezenden" ;
+  ea:alias "TW-T-BgZ-025" ;
+  dcterms:description "GTK Verzender: Wanneer een gegevenselement van elders betrokken is, en er zijn geen metagegevens opgeslagen, dan MOGEN deze NIET meegezonden worden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-026> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-026" ;
+  dcterms:title "Meezenden van persistente gegevens (bij volgende bevraging)" ;
+  ea:alias "TW-T-BgZ-026" ;
+  dcterms:description "GTK Verzender: Wanneer het gegevenselement niet van elders betrokken is, en het systeem kan persistente identificaties (die bij een volgende bevraging hetzelfde zijn) aanmaken, dan MOETEN deze meegezonden worden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-027> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-027" ;
+  dcterms:title "Niet meezenden van niet-persistente gegevens" ;
+  ea:alias "TW-T-BgZ-027" ;
+  dcterms:description "GTK Verzender: Wanneer het gegevenselement niet van elders betrokken is, en het systeem kan geen persistente identificaties aanmaken, dan ZOUDEN GEEN identificaties MOGEN worden meegezonden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-028> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-028" ;
+  dcterms:title "Geen identificaties meesturen bij geen onderscheid" ;
+  ea:alias "TW-T-BgZ-028" ;
+  dcterms:description "GTK Verzender: Wanneer het systeem geen onderscheid kan maken tussen eigen en van elders betrokken informatie, ZOUDEN GEEN identificaties MOGEN worden meegezonden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-029> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-029" ;
+  dcterms:title "Mogelijkheid tot opvragen BgZ" ;
+  ea:alias "TW-T-BgZ-029" ;
+  dcterms:description "GTK Ontvanger MOET de mogelijkheid bieden om een BgZ op te vragen bij een beschikbaarstellend EPD. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-030> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-030" ;
+  dcterms:title "Mogelijkheid tot kiezen te bevragen zorginstelling" ;
+  ea:alias "TW-T-BgZ-030" ;
+  dcterms:description "Use case “Opvraging BgZ bij eerdere behandelaar”: Een zorgverlener MOET een te bevragen zorginstelling kunnen kiezen, ofwel een lijst tonen met alle beschikbare BgZ's in een repository. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-031> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-031" ;
+  dcterms:title "Mogelijkheid tot ontvangen BgZ" ;
+  ea:alias "TW-T-BgZ-031" ;
+  dcterms:description "GTK Ontvanger en de eventuele achterliggende systemen (zoals een EPD) MOETEN de mogelijkheid bieden om een BgZ te ontvangen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-032> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-032" ;
+  dcterms:title "Informeren over ontvangen van BgZ" ;
+  ea:alias "TW-T-BgZ-032" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Het EPD MOET de betrokken afdelingen (administratief en/of specialisme) kunnen verwittigen van een ontvangen notificatie, waarna passende afhandeling daarvan plaats kan vinden. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-033> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-033" ;
+  dcterms:title "Tonen van ontvangen BgZ" ;
+  ea:alias "TW-T-BgZ-033" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD MOET alle informatie die via een BgZ ontvangen wordt kunnen tonen aan de zorgverlener. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-034> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-034" ;
+  dcterms:title "Beschrijven mogelijkheden tot hergebruik" ;
+  ea:alias "TW-T-BgZ-034" ;
+  dcterms:description "GTK Ontvanger en de systemen 'achter' GTK Ontvanger MOETEN beschrijven welke mogelijkheden ze wel en niet bieden betreffende hergebruik. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-035> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-035" ;
+  dcterms:title "Overnemen BgZ bij medische relevantie" ;
+  ea:alias "TW-T-BgZ-035" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD MOET in staat zijn een ontvangen of geraadpleegde BgZ over te nemen wanneer dat medisch relevant is. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-036> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-036" ;
+  dcterms:title "Overnemen verwijsbrief bij medische relevantie" ;
+  ea:alias "TW-T-BgZ-036" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD MOET in staat zijn een ontvangen of geraadpleegde verwijsbrief over te nemen wanneer dat medisch relevant is. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-037> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-037" ;
+  dcterms:title "Overnemen van gegevens als discrete zibs" ;
+  ea:alias "TW-T-BgZ-037" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD dat gegevens overneemt MOET deze overnemen als discrete zibs. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-038> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-038" ;
+  dcterms:title "Overgenomen zibs kunnen ontsluiten" ;
+  ea:alias "TW-T-BgZ-038" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD dat zibs overneemt MOET deze ook weer als zibs kunnen ontsluiten. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-039> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-039" ;
+  dcterms:title "Metagegevens op document-niveau" ;
+  ea:alias "TW-T-BgZ-039" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD MOET metagegevens op document-niveau op kunnen slaan. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-040> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-040" ;
+  dcterms:title "Metagegevens op zib-niveau opslaan bij ontvangen" ;
+  ea:alias "TW-T-BgZ-040" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Een EPD MOET metagegevens op zib-niveau op kunnen slaan. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-041> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-041" ;
+  dcterms:title "Metagegevens op zib-niveau bij overnemen" ;
+  ea:alias "TW-T-BgZ-041" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Bij iedere overgenomen zib MOETEN de metagegevens worden opgeslagen. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-042> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-042" ;
+  dcterms:title "Overnemen van verantwoordelijke zorgverlener" ;
+  ea:alias "TW-T-BgZ-042" ;
+  dcterms:description "Voor de systemen 'achter' GTK Ontvanger geldt: Daarnaast ZOU de verantwoordelijke zorgverlener MOETEN worden overgenomen wanneer deze in de zib of de metagegevens van de zib zit. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-043> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-043" ;
+  dcterms:title "Kunnen verzenden van BgZ en correspondentie" ;
+  ea:alias "TW-T-BgZ-043" ;
+  dcterms:description "GTK Verzender MOET de BgZ en correspondentie kunnen verzenden naar andere instellingen van Medisch Specialistische Zorg. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-044> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-044" ;
+  dcterms:title "Kunnen ontvangen van BgZ en correspondentie" ;
+  ea:alias "TW-T-BgZ-044" ;
+  dcterms:description "GTK Ontvanger MOET de BgZ en correspondentie kunnen ontvangen vanuit een andere instelling van Medisch Specialistische Zorg. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-045> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-045" ;
+  dcterms:title "Secties van BgZ kunnen ontvangen en hergebruiken" ;
+  ea:alias "TW-T-BgZ-045" ;
+  dcterms:description "GTK Ontvanger en de systemen achter GTK Ontvanger (bijvoorbeeld het EPD) MOETEN aangewezen of gekozen secties van de BgZ kunnen ontvangen en hergebruiken vanuit een andere instelling van Medisch Specialistische Zorg. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-046> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-046" ;
+  dcterms:title "Procedures rondom uitwisselen van BgZ en correspondentie" ;
+  ea:alias "TW-T-BgZ-046" ;
+  dcterms:description "De Twiin Deelnemer (zorgorganisatie) MOET procedures rondom het uitwisselen van de BgZ en correspondentie met andere instellingen van Medisch Specialistische Zorg hebben beschreven en geïmplementeerd. ;" .
+
+<urn:researchmaster:twiin:as:req:TW-T-BgZ-047> a rm:Requirement ;
+  dcterms:identifier "TW-T-BgZ-047" ;
+  dcterms:title "Opvragen relevante gegevens voor uitvoering" ;
+  ea:alias "TW-T-BgZ-047" ;
+  dcterms:description "De nieuwe behandelaar MAG alleen de gegevens opvragen die relevant zijn voor de uitvoering van de nieuwe behandelrelatie. ;" .
