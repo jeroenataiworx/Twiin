@@ -10120,7 +10120,7 @@
 <p>FHIR® search or read queries that can be used to retrieve FHIR® resources that have been made available at the Sending GTK</p>
 </li>
 <li>
-<p>Authorization base (see <a href="../10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-base">Twiin-07 | Token Request | Authorization base</a> )</p>
+<p>Authorization base (see <a href="../10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-base">Twiin-07 | Token Request | Authorization base</a> )</p>
 </li>
 </ul>
 <p>The payload of this message consists of a <a href="https://hl7.org/fhir/stu3/task.html">https://hl7.org/fhir/stu3/task.html</a> resource that contains at least the details mentioned above. This message is sent to communicate both a new and an updated data set to the Receiving GTK. The message results in a Task instance that will be referred to as the Notification Task.</p>
@@ -10195,7 +10195,7 @@
 <tr>
 <td><strong>input:authorization-base</strong> ;</td>
 <td><strong>1</strong>..<strong>1</strong> ;</td>
-<td>The <a href="../10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-base">Twiin-07 | Token Request | Authorization base</a> to be used when retrieving the data. ;   Constraints: ;     type.coding ;     system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskParameter" ;     code = "authorization-base". ;       valueString ;</td>
+<td>The <a href="../10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-base">Twiin-07 | Token Request | Authorization base</a> to be used when retrieving the data. ;   Constraints: ;     type.coding ;     system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskParameter" ;     code = "authorization-base". ;       valueString ;</td>
 </tr>
 <tr>
 <td><strong>input:get-workflow-task</strong> ;</td>
@@ -10227,7 +10227,7 @@
 </li>
 </ul>
 <p>The Receiving GTK must accept both media types <em>application/fhir+json</em> and <em>application/fhir+xml</em>.</p>
-<p>On receiving the submission, the Receiving GTK must validate the resource and respond with one of the HTTP codes defined in the <a href="10-3-1-twiin-01-send-notification-task.html#response-message">10.5.1 | Twiin-01 | Send Notification Task | Response message</a> .</p>
+<p>On receiving the submission, the Receiving GTK must validate the resource and respond with one of the HTTP codes defined in the <a href="10-3-1-twiin-01-send-notification-task.html#Response-message">10.5.1 | Twiin-01 | Send Notification Task | Response message</a> .</p>
 <p>The Notification should trigger an event in the Receiving GTK to facilitate the expected Pull.</p>
 <p>Persistence of the Notification Task as a FHIR® resource is not required, whether it is necessary to persist is purely up to the receiving GTK and its internal implementation.</p>
 <p>When the data set for which a Notification message has been sent is updated in the Sending GTK, the Sending GTK must inform the Receiving GTK about this update by sending a new Notification Message. In this case, Task.input:read-available-resource and Task.input:query-available-resources should only list the updated FHIR® resources. This way, the update can be communicated as a delta to the original data set. This relieves the Receiving GTK of determining which resources have changed in a larger set of resources. Note that the value of Task.identifier for the new Notification Task must differ from the value of Task.identifier Notification Task for the original data set, while the value of Task.groupIdentifier must be the same for all Notification Tasks on the same data set. This way, consecutive Notification Tasks on the same data set can be related to each other by the value of Task.groupIdentifier.</p>

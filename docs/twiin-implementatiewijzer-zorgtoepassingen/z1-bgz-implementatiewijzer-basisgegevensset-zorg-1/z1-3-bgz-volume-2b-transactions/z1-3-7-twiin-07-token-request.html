@@ -10321,7 +10321,7 @@
 </tr>
 <tr>
 <td><strong>alg</strong> ;</td>
-<td>Cryptographic algorithm used to sign the client assertion. ;   See <a href="https://www.rfc-editor.org/rfc/rfc7518#section-3.1">https://www.rfc-editor.org/rfc/rfc7518#section-3.1</a> . ;   All algorithms are described at <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#signature-algorithms">Twiin-07 | Token Request | Signature Algorithms</a>. ;</td>
+<td>Cryptographic algorithm used to sign the client assertion. ;   See <a href="https://www.rfc-editor.org/rfc/rfc7518#section-3.1">https://www.rfc-editor.org/rfc/rfc7518#section-3.1</a> . ;   All algorithms are described at <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Signature-Algorithms">Twiin-07 | Token Request | Signature Algorithms</a>. ;</td>
 <td>Yes ;</td>
 </tr>
 <tr>
@@ -10402,7 +10402,7 @@
 </tr>
 <tr>
 <td><strong>alg</strong> ;</td>
-<td>Cryptographic algorithm used to sign the authorization assertion. ;   See <a href="https://www.rfc-editor.org/rfc/rfc7518#section-3.1">https://www.rfc-editor.org/rfc/rfc7518#section-3.1</a> . ;   All algorithms are described at <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#signature-algorithms">Twiin-07 | Token Request | Signature Algorithms</a>. ;</td>
+<td>Cryptographic algorithm used to sign the authorization assertion. ;   See <a href="https://www.rfc-editor.org/rfc/rfc7518#section-3.1">https://www.rfc-editor.org/rfc/rfc7518#section-3.1</a> . ;   All algorithms are described at <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Signature-Algorithms">Twiin-07 | Token Request | Signature Algorithms</a>. ;</td>
 <td>Yes ;</td>
 </tr>
 <tr>
@@ -10479,7 +10479,7 @@
 </tr>
 <tr>
 <td><strong>authorization_base</strong> ;</td>
-<td>See <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-base">Authorization base</a> ;</td>
+<td>See <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-base">Authorization base</a> ;</td>
 <td>No ;</td>
 </tr>
 <tr>
@@ -10525,7 +10525,7 @@
 </tr>
 <tr>
 <td><strong>assertion</strong> ;</td>
-<td>JWT authorization assertion as specified in paragraph <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-grant">Authorization grant</a>. ;</td>
+<td>JWT authorization assertion as specified in paragraph <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-grant">Authorization grant</a>. ;</td>
 <td>Yes ;</td>
 </tr>
 <tr>
@@ -10535,7 +10535,7 @@
 </tr>
 <tr>
 <td><strong>client_assertion</strong> ;</td>
-<td>JWT client assertion as specified in paragraph <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#request-message">Request message</a>. ;</td>
+<td>JWT client assertion as specified in paragraph <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Request-message">Request message</a>. ;</td>
 <td>Yes ;</td>
 </tr>
 <tr>
@@ -10545,7 +10545,7 @@
 </tr>
 <tr>
 <td><strong>scope</strong> ;</td>
-<td>Space separated list of requested scopes, see paragraph <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-scope">Authorization scope</a>. ;     The scope must not be encoded before the <code>x-www-form-urlencoded</code> encoding. e.g. before encoding it should look like: ;     <code>patient/Observation.s?code=http://loinc.org\|29463-7</code></td>
+<td>Space separated list of requested scopes, see paragraph <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-scope">Authorization scope</a>. ;     The scope must not be encoded before the <code>x-www-form-urlencoded</code> encoding. e.g. before encoding it should look like: ;     <code>patient/Observation.s?code=http://loinc.org\|29463-7</code></td>
 <td>Conditional ;</td>
 </tr>
 </tbody>
@@ -10569,13 +10569,13 @@
 <p><span id="Authorization-base"></span>
 <span id="Z1.3.7|Twiin-07|TokenRequest-Authorizationbase"></span></p>
 <h3 id="authorization-base">Authorization base</h3>
-<p>When the Sending System receives a request from the Receiving System to access certain data, it is the primary responsibility of the Sending System to verify that the Receiving System is authorized to access that data. When a system receives an authorization base, it shall not use the UZI-rolcode to determine whether access should be granted. When publishing data on a resource server to be collected by the Receiving System, many Sending Systems register the authorization to access that data as an authorization base of some kind. To facilitate that authorization process, the Sending System may submit the authorization base (or a reference to it) to the Receiving System as part of the Notification (see section <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.html#messages">Notification message</a>). If the Receiving System received an authorization base in the Notification, it must include that authorization base in the access token request to the Sending System (see section <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-grant">Authorization grant</a>). This enables the authorization server of the Sending System to determine if the requested access can be granted based on the provided authorization base.</p>
+<p>When the Sending System receives a request from the Receiving System to access certain data, it is the primary responsibility of the Sending System to verify that the Receiving System is authorized to access that data. When a system receives an authorization base, it shall not use the UZI-rolcode to determine whether access should be granted. When publishing data on a resource server to be collected by the Receiving System, many Sending Systems register the authorization to access that data as an authorization base of some kind. To facilitate that authorization process, the Sending System may submit the authorization base (or a reference to it) to the Receiving System as part of the Notification (see section <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.html#Messages">Notification message</a>). If the Receiving System received an authorization base in the Notification, it must include that authorization base in the access token request to the Sending System (see section <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-grant">Authorization grant</a>). This enables the authorization server of the Sending System to determine if the requested access can be granted based on the provided authorization base.</p>
 <p>Since an authorization base is to be processed by the Sending System only, the form and contents of an authorization base are determined by the Sending System. The Receiving System should not take any dependency on the format or contents of an authorization base.</p>
 <p><span id="User-authentication"></span>
 <span id="Z1.3.7|Twiin-07|TokenRequest-Userauthentication"></span></p>
 <h3 id="user-authentication">User authentication</h3>
 <p>Healthcare professionals are identified in their EHR system by logging in with their personal account. When a user of the Receiving System wants to request resources at the Sending System, the Sending System must be able to identify the user at the Receiving System as a legitimate healthcare professional who is working for the receiving organization before it can provide the requested data. Therefore, the Receiving System must implement the appropriate means to ensure the authenticity of the user.</p>
-<p>The Sending System can identify the healthcare professional at the receiving organization that is requesting patient data by the following claims in the authorization assertion of the access token request (see <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#authorization-grant">Authorization grant</a>):</p>
+<p>The Sending System can identify the healthcare professional at the receiving organization that is requesting patient data by the following claims in the authorization assertion of the access token request (see <a href="../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.html#Authorization-grant">Authorization grant</a>):</p>
 <ul>
 <li>
 <p><strong>sub</strong>: Identifier of the healthcare organization</p>

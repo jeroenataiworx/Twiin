@@ -2,7 +2,7 @@
   "generator": "ResearchMaster GitHub Static Export",
   "version": "0.1.9",
   "mkdocsBaseline": "1.0.6",
-  "generatedAtUtc": "2026-12-05T14:10:31.281172+00:00",
+  "generatedAtUtc": "2026-12-05T14:44:48.751868+00:00",
   "sourcePackageName": "input",
   "documentation": {
     "name": "AORTA",
@@ -427,11 +427,11 @@
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements/10-2-3-tta-fhir-notified-pull/10-2-3-1-notified-pull-data-interactions.md",
-      "sha256": "a92b36e2cd39ff1350e6dde108ccecc6fbaf48715654f18d0889f65712456a26"
+      "sha256": "1e0747a5d41ef7858e53492c8ddbc07faedb93cc5e8647ab2b3d15ee6ad644f1"
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements/10-2-3-tta-fhir-notified-pull/pve-notified-pull.md",
-      "sha256": "9e3e88c20e6b1cd7836ce6a3ee67b505f8e0805c837079b8a70d41b9ac7adc3a"
+      "sha256": "e784f7232b891314bed698be451fda93ed4ef63c897ac4eb900cdc6a92de3144"
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-2-kern-volume-2a-twiin-technical-agreements/10-2-3-tta-fhir-notified-pull.md",
@@ -443,7 +443,7 @@
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md",
-      "sha256": "f2a4784ceff5b9ea07ff4bdfc694d6072f486eb6e6bacaa87b16ad1370273d76"
+      "sha256": "1be9f7d3624e0f23fcc9e3d7a6313aaf0458bc1b7f817fd04340220b80f0908f"
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md",
@@ -511,7 +511,7 @@
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-5-tta-fhir-authentication-authorization/pve-authorization.md",
-      "sha256": "f5c6f934dd04d7e562323b8e31e09f120548517350935ac1635e00a11513df3c"
+      "sha256": "1909811d3aedaedcad2634d100a2f4464e4be6967445b7988e15e67be4281f9a"
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-5-tta-fhir-authentication-authorization.md",
@@ -567,7 +567,7 @@
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-1-identification-and-authentication/10-4-5-ihe-iti-40-provide-x-user-assertion.md",
-      "sha256": "35c57bc0b08c68eefb1f62e637a707718ed8d87520b59c31af07107cca94f316"
+      "sha256": "c79b6103f9f6e2307daf344e5821bec977172ab616f94fef969c6d647ab5273b"
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-1-identification-and-authentication.md",
@@ -579,7 +579,7 @@
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md",
-      "sha256": "77165cd584b79af2d2188178134ed2fb11dd2b246f2f746c16a5bc39668a0f02"
+      "sha256": "a84fe8fe1b676cd72083286e0a418e04d9065bf6551623a4cea4e82ef3127dae"
     },
     {
       "path": "markdown/10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization.md",
@@ -835,7 +835,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-generiek/eisen-gtk/pve-overige-generieke-functie-eisen-gtk.md",
-      "sha256": "4545269c9325915a76cf41363c1c232f2650d37374c5f68a2132ea13f3aa94ef"
+      "sha256": "80d7139041d48aecc376dd92fa0e620199d43cad299dc561801db97519d388f1"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-generiek/eisen-gtk.md",
@@ -871,7 +871,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-1-tta-exchanging-bgz-fhir-notified-pull/z1-2-1-1-bgz-data-interactions.md",
-      "sha256": "fc70cdcb03b411046482ddf78c827aae8d83e411afd0363cf1dabc9b59f19f2e"
+      "sha256": "d873b6a068d18b824712ba5f4e4c01611e61f93b6b49243de64f99c896b447f0"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-1-tta-exchanging-bgz-fhir-notified-pull/z1-2-1-2-bgz-authentication-authorization.md",
@@ -887,7 +887,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-3-tta-retrieving-bgz-soap-indexed-pull.md",
-      "sha256": "6cb7edaa70e114820874a25e7782ec5e8722d9fd1b24c3488fe3d82d4148c98c"
+      "sha256": "996025e62aaf74cad314507bcc9b13ff7f0510b2e03093ae2f4ade9721857b8a"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-2-bgz-volume-2a-twiin-technical-agreement/z1-2-4-tta-exchanging-bgz-soap-push.md",
@@ -899,7 +899,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-1-twiin-01-send-bgz-notification-task.md",
-      "sha256": "e4807f6ca4f3d6637ff34b17664fba2819e3c78b371fd550135bdf0c0ae3c6f7"
+      "sha256": "8868eac9c8169f73cce083cd1b71644b6d1716c9fa02499fb5baf57f58a2cb33"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-2-twiin-02-cancel-bgz-notification-task.md",
@@ -919,7 +919,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-7-twiin-07-token-request.md",
-      "sha256": "adcd49c01e848e705fd764ae4174e944c4d7c689ec679d5612bfafbbe3076e61"
+      "sha256": "484cfaff6010bc94fca9656cd6c0a408ead19e1c0323afd80d3d7721b687c585"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions.md",
@@ -955,11 +955,11 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-notified-pull-eisen.md",
-      "sha256": "e742a8a60dcaab5956a95bc1497e999ad848fa8ae66486310dbf3e4334e424a1"
+      "sha256": "71123eba2f71a489812d954cab88969d26d2bbbd28464bf9b4ce5508b3feeb2e"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-overige-generieke-functie-eisen.md",
-      "sha256": "c59d9f18f187d1384e34a42440f9022d5cb773833b98fb1d04d2e4ca70232266"
+      "sha256": "edfc123660e72ffe374a6a9c875bd8d7ba630868dc40cc9315d313aa80aa8593"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-5-bgz-pve/bgz-pve-validatie-eisen.md",
@@ -1023,7 +1023,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-2a-twiin-technical-agreement/z2-2-1-bb-indexed-pull.md",
-      "sha256": "e7cf8693d7a09983bfbb1ebf4017522e372344236e42a7deac890b1fe464b3e3"
+      "sha256": "219ff0bb93cba5aa6659a7bc575f8bb8778921b3c01641dbf331b2c5377f8bf6"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z2-bb-implementatiewijzer-beeldbeschikbaarheid-1-2/z2-2-bb-volume-2a-twiin-technical-agreement/z2-2-2-bb-push.md",
@@ -1079,7 +1079,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
-      "sha256": "aeb12160b0c6725ab983de5e656fae1279a6089af2d8e4b32fc1de21602f0dc6"
+      "sha256": "5ca658b7da7288637ab8062d42dcf0326c4e29aeb39e783dd243d94a67ea3b62"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-1-cor-volume-1-functioneel-overzicht/z3-1-1-uitwisseling-correspondentie-bij-verwijzing.md",
@@ -1091,7 +1091,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.md",
-      "sha256": "3d77c9696019828684a3eed13637686a5f4cb7f8ff0bf1b46a1646358674294e"
+      "sha256": "0ce52554c8adb7bea0a604f8cd72e5ee307ab63cee810cf9b9e0f2deda69c528"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-2-cor-authentication-authorization.md",
@@ -1111,7 +1111,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-1-twiin-01-send-cor-notification-task.md",
-      "sha256": "f1aa9da856327386e4adcaf880c0a74d97cdfa9216f75f0fb8f1b5bf606d5c55"
+      "sha256": "bda00beb783a46fca0c8e19b68687e43df241585ac7fb362912597027806821d"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.md",
@@ -1131,7 +1131,7 @@
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-7-twiin-07-token-request.md",
-      "sha256": "d8cd5381d723511cf500275528676009880bbf21dcd6d88daf4edfdbefb34988"
+      "sha256": "87302795d69a70b722f0d454d80ae965fa1fccc414a311fae24abb83c28fbde5"
     },
     {
       "path": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties.md",
@@ -1161,7 +1161,7 @@
   "sourceRoot": "source/",
   "issuePublication": {
     "source": "Harvester",
-    "issueCount": 54,
+    "issueCount": 45,
     "issueIndex": "docs/issues/index.html",
     "snapshot": "immutable at signature time"
   }

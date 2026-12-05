@@ -97,7 +97,7 @@ De volgende generieke functie-eisen zijn van toepassing voor het GTK. Toelichtin
 | **Functie** ; | Autorisatie ; |
 | **Rol** ; | GTK ; |
 | **Actor** ; | GTK Ontvanger ; |
-| **Referenties** ; | [Twiin-07 \| Token Request \| Access token request](../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#access-token-request) ; [Twiin-07 \| Token Request \| Authorization grant](../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#authorization-grant) ; [Twiin-07 \| Token Request \| Authorization base](../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#authorization-base) ; |
+| **Referenties** ; | [Twiin-07 \| Token Request \| Access token request](../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#Access-token-request) ; [Twiin-07 \| Token Request \| Authorization grant](../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#Authorization-grant) ; [Twiin-07 \| Token Request \| Authorization base](../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#Authorization-base) ; |
 | **Toetsingscategorie** ; | Via Twiin ; |
 | **Toetsingsvorm** ; | Technisch ; |
 | **Niveau** ; | Generiek ; |

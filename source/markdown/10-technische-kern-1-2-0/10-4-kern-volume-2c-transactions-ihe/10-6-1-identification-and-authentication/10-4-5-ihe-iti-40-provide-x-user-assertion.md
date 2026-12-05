@@ -47,7 +47,7 @@ This transaction is used to add user attributes in the SOAP TTA transactions. Th
 <span id="Messages[hardBreak]Provide-X-User-Assertion"></span>
 <span id="IHEITI-40|ProvideX-UserAssertion-MessagesProvideX-UserAssertion"></span>
 
-## **Messages**
+## **Messages**   
  Provide X-User Assertion
 
 For more technical specification, see the original document: [https://profiles.ihe.net/ITI/TF/Volume2/ITI-40.html](https://profiles.ihe.net/ITI/TF/Volume2/ITI-40.html)

@@ -2,7 +2,7 @@
 
 **Issue-ID:** `a4db59abedc0c3ea70a3`  
 **Bronbestand:** `issues.json`  
-**Bronrecord:** `52`  
+**Bronrecord:** `43`  
 **Type:** `OUT_OF_SCOPE_CONNECTION`  
 **Status op exportmoment:** `REVIEW_REQUIRED`  
 
@@ -23,7 +23,7 @@
 | COR-2a-NS-06 ; | network security ; | GTK verzender, GTK ontvanger ; | Wanneer GTK verzender en GTK ontvanger de geldigheid van een PKIo-servercertficaat controleren, doen zij dit op basis van de afspraken in het Certification Practice Statement (CPS) PKIoverheid. ; | Zie [https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm](https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm), hoofdstuk 2 ; |
 |  |  |  |  |  |
 | COR-2b-trans-01 ; | Transactions - BgZ interactions ; | GTK verzender ; | GTK verzender is in staat een Workflow-Task aan te maken ; | Transactie 1 van [Z3.2.1.1 \| COR - Data interactions](z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.md) ; |
-| COR-2b-trans-02 ; | Transactions - BgZ interactions ; | GTK verzender ; | GTK verzender is in staat een notificatie-create-request te versturen ; | Transactie 2 van [Z3.2.1.1 \| COR - Data interactions](z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.md) ;   Specificatie: [10.5.1 \| Twiin-01 \| Send Notification Task \| Request message](../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md#request-message) ; |
+| COR-2b-trans-02 ; | Transactions - BgZ interactions ; | GTK verzender ; | GTK verzender is in staat een notificatie-create-request te versturen ; | Transactie 2 van [Z3.2.1.1 \| COR - Data interactions](z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.md) ;   Specificatie: [10.5.1 \| Twiin-01 \| Send Notification Task \| Request message](../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md#Request-message) ; |
 ```
 
 ## Volledige oorspronkelijke bevinding

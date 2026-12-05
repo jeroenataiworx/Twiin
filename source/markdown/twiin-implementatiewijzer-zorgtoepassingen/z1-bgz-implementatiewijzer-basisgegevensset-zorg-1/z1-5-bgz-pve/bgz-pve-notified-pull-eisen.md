@@ -66,7 +66,7 @@ De eisen van communicatiepatroon Notified Pull die benodigd voor deze toepassing
 | **Patroon** ; | Notified Pull ; |
 | **Actor** ; | GTK Verzender ; |
 | **Toepassing** ; | BgZ Correspondentie ; |
-| **Referenties** ; | [Twiin-07 \| Token Request \| Authorization base](../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#authorization-base) ; |
+| **Referenties** ; | [Twiin-07 \| Token Request \| Authorization base](../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#Authorization-base) ; |
 | **Toetsingscategorie** ; | Via Twiin ; |
 | **Toetsingsvorm** ; | Technisch ; |
 | **Niveau** ; | Generiek ; |
@@ -96,7 +96,7 @@ De eisen van communicatiepatroon Notified Pull die benodigd voor deze toepassing
 | **Patroon** ; | Notified Pull ; |
 | **Actor** ; | GTK Verzender ; |
 | **Toepassing** ; | BgZ Correspondentie ; |
-| **Referenties** ; | [Twiin-07 \| Token Request \| Access token request](../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#access-token-request) ; |
+| **Referenties** ; | [Twiin-07 \| Token Request \| Access token request](../../../10-technische-kern-1-2-0/10-4-kern-volume-2c-transactions-ihe/10-6-2-authorization/10-3-7-twiin-07-token-request.md#Access-token-request) ; |
 | **Toetsingscategorie** ; | Via Twiin ; |
 | **Toetsingsvorm** ; | Technisch ; |
 | **Niveau** ; | Generiek ; |

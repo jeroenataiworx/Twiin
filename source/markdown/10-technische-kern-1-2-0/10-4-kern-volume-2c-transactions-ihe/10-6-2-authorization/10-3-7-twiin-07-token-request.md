@@ -68,7 +68,7 @@ The header carries the claims listed below:
 | **Claim** ; | **Description** ; | **Required** ; |
 | --- | --- | --- |
 | **typ** ; | Token type, must be “JWT” ; | Yes ; |
-| **alg** ; | Cryptographic algorithm used to sign the client assertion. ;   See [https://www.rfc-editor.org/rfc/rfc7518#section-3.1](https://www.rfc-editor.org/rfc/rfc7518#section-3.1) . ;   All algorithms are described at [Twiin-07 \| Token Request \| Signature Algorithms](10-3-7-twiin-07-token-request.md#signature-algorithms). ; | Yes ; |
+| **alg** ; | Cryptographic algorithm used to sign the client assertion. ;   See [https://www.rfc-editor.org/rfc/rfc7518#section-3.1](https://www.rfc-editor.org/rfc/rfc7518#section-3.1) . ;   All algorithms are described at [Twiin-07 \| Token Request \| Signature Algorithms](10-3-7-twiin-07-token-request.md#Signature-Algorithms). ; | Yes ; |
 | **kid** ; | Identifier of the key pair used to sign this JWT. ;   See [https://www.rfc-editor.org/rfc/rfc7515#section-4.1.4](https://www.rfc-editor.org/rfc/rfc7515#section-4.1.4). ; | Yes ; |
 
 The payload contains a set of claims listed below:
@@ -101,7 +101,7 @@ The header carries the claims listed below:
 | **Claim** ; | **Description** ; | **Required** ; |
 | --- | --- | --- |
 | **typ** ; | Token type, must be “JWT” ; | Yes ; |
-| **alg** ; | Cryptographic algorithm used to sign the authorization assertion. ;   See [https://www.rfc-editor.org/rfc/rfc7518#section-3.1](https://www.rfc-editor.org/rfc/rfc7518#section-3.1) . ;   All algorithms are described at [Twiin-07 \| Token Request \| Signature Algorithms](10-3-7-twiin-07-token-request.md#signature-algorithms). ; | Yes ; |
+| **alg** ; | Cryptographic algorithm used to sign the authorization assertion. ;   See [https://www.rfc-editor.org/rfc/rfc7518#section-3.1](https://www.rfc-editor.org/rfc/rfc7518#section-3.1) . ;   All algorithms are described at [Twiin-07 \| Token Request \| Signature Algorithms](10-3-7-twiin-07-token-request.md#Signature-Algorithms). ; | Yes ; |
 | **kid** ; | Identifier of the key pair used to sign this JWT. ;   See [https://www.rfc-editor.org/rfc/rfc7515#section-4.1.4](https://www.rfc-editor.org/rfc/rfc7515#section-4.1.4). ; | Yes ; |
 
 The payload contains a set of claims that carry information required by NEN 7512 and NEN 7513.
@@ -119,7 +119,7 @@ The payload contains a set of claims that carry information required by NEN 7512
 | **user_id** ; | Identifier of the **responsible user**(healthcare professional) who requests access. ;     **Preferred: UZI nummer** ;   Allowed formats for this identifier are: ;     `urn:oid:2.16.528.1.1007.3.1.<UZI>` (without leading zero of UZI) ;     `http://fhir.nl/fhir/NamingSystem/uzi-nr-pers\|<UZI>` ;     [5.1 \| Vertrouwen: Identificatie](../../../5-vertrouwensmodel/5-1-vertrouwen-identificatie.md) ;       **User or system** ;   In some cases a system is allowed to access data without a specific user being involved. Whenever there is a request for patient information, the identifier of the responsible user MUST be communicated. The only known exception to this rule is the retrieval of the Workflow Task that is requested based on the Notification Task in the TTA Notified Pull. ; | Yes ; |
 | **user_role** ; | Code of the role of the responsible user (healthcare professional) who requests access. ;     **Preferred: UZI rolcode** ;   Allowed formats for this code are: ;     `urn:oid:2.16.840.1.113883.2.4.15.111.<UZI rolcode` (without leading zero, both before and after the . within the UZI rolcode) ;     `http://fhir.nl/fhir/NamingSystem/uzi-rolcode\|<UZI rolcode>` ;     [5.1 \| Vertrouwen: Identificatie](../../../5-vertrouwensmodel/5-1-vertrouwen-identificatie.md) ;       User identification (user_id and user_role claims) is only required in the authorization assertion when access to patient data is requested. This implies that these claims are not required in authorization assertions used in access token requests for Notification endpoints. ; | Conditional ; |
 | **authorizer** ; | Identifier of the **healthcare organization**that grants access. ;   **URA nummer**is mandatory, *additionaly*other identifiers may be added. ;   The codesystem (`issuing_system`) for the identifier is also mandatory. For URA this is OID: 2.16.528.1.1007.3.3 ;   [5.1 \| Vertrouwen: Identificatie](../../../5-vertrouwensmodel/5-1-vertrouwen-identificatie.md) ;     Allowed format for this identifier is: ;     `http://fhir.nl/fhir/NamingSystem/ura\|<URA>` ; | Yes ; |
-| **authorization_base** ; | See [Authorization base](10-3-7-twiin-07-token-request.md#authorization-base) ; | No ; |
+| **authorization_base** ; | See [Authorization base](10-3-7-twiin-07-token-request.md#Authorization-base) ; | No ; |
 | **patient** ; | Identifier of the patient for whom data is exchanged. ;   [5.1 \| Vertrouwen: Identificatie](../../../5-vertrouwensmodel/5-1-vertrouwen-identificatie.md) ;     Allowed format for this identifier is: ;     `urn:oid:2.16.840.1.113883.2.4.6.3.<BSN>` (without leading zero of BSN) ;         Patient identification is only required when the Sending System requests access to the Notification endpoint of the Receiving System and the Sending System does not provide a Workflow Task that refers to a Patient resource containing the BSN of the patient. This way, the Receiving System is always able to identify a patient by BSN based on a Notification. The Receiving System must support receiving the BSN through the patient claim. ; | Conditional ; |
 
 The Issuer of the authorization assertion may include additional claims in the authorization assertion, but the Issuer shall not require the authorization server to process these claims.
@@ -151,11 +151,11 @@ Based on the paragraphs above each access token request contains the parameters 
 | **Parameter** ; | **Value** ; | **Required** ; |
 | --- | --- | --- |
 | **grant_type** ; | "urn:ietf:params:oauth:grant-type:jwt-bearer" ; | Yes ; |
-| **assertion** ; | JWT authorization assertion as specified in paragraph [Authorization grant](10-3-7-twiin-07-token-request.md#authorization-grant). ; | Yes ; |
+| **assertion** ; | JWT authorization assertion as specified in paragraph [Authorization grant](10-3-7-twiin-07-token-request.md#Authorization-grant). ; | Yes ; |
 | **client_assertion_type** ; | "urn:ietf:params:oauth:client-assertion-type:jwt-bearer" ; | Yes ; |
-| **client_assertion** ; | JWT client assertion as specified in paragraph [Request message](10-3-7-twiin-07-token-request.md#request-message). ; | Yes ; |
+| **client_assertion** ; | JWT client assertion as specified in paragraph [Request message](10-3-7-twiin-07-token-request.md#Request-message). ; | Yes ; |
 | **client_id** ; | ID of the resource client. This ID is issued by the authorization server. The value of the "client_id" parameter must identify the same client as is identified by the client assertion. ; | Yes ; |
-| **scope** ; | Space separated list of requested scopes, see paragraph [Authorization scope](10-3-7-twiin-07-token-request.md#authorization-scope). ;     The scope must not be encoded before the `x-www-form-urlencoded` encoding. e.g. before encoding it should look like: ;     `patient/Observation.s?code=http://loinc.org\|29463-7` | Conditional ; |
+| **scope** ; | Space separated list of requested scopes, see paragraph [Authorization scope](10-3-7-twiin-07-token-request.md#Authorization-scope). ;     The scope must not be encoded before the `x-www-form-urlencoded` encoding. e.g. before encoding it should look like: ;     `patient/Observation.s?code=http://loinc.org\|29463-7` | Conditional ; |
 
 Note that the access token request effectively contains two JWT assertions:
 
@@ -181,7 +181,7 @@ Clients should be designed to handle token expiration by obtaining a new access 
 
 ### Authorization base
 
-When the Sending System receives a request from the Receiving System to access certain data, it is the primary responsibility of the Sending System to verify that the Receiving System is authorized to access that data. When a system receives an authorization base, it shall not use the UZI-rolcode to determine whether access should be granted. When publishing data on a resource server to be collected by the Receiving System, many Sending Systems register the authorization to access that data as an authorization base of some kind. To facilitate that authorization process, the Sending System may submit the authorization base (or a reference to it) to the Receiving System as part of the Notification (see section [Notification message](../../10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md#messages)). If the Receiving System received an authorization base in the Notification, it must include that authorization base in the access token request to the Sending System (see section [Authorization grant](10-3-7-twiin-07-token-request.md#authorization-grant)). This enables the authorization server of the Sending System to determine if the requested access can be granted based on the provided authorization base.
+When the Sending System receives a request from the Receiving System to access certain data, it is the primary responsibility of the Sending System to verify that the Receiving System is authorized to access that data. When a system receives an authorization base, it shall not use the UZI-rolcode to determine whether access should be granted. When publishing data on a resource server to be collected by the Receiving System, many Sending Systems register the authorization to access that data as an authorization base of some kind. To facilitate that authorization process, the Sending System may submit the authorization base (or a reference to it) to the Receiving System as part of the Notification (see section [Notification message](../../10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md#Messages)). If the Receiving System received an authorization base in the Notification, it must include that authorization base in the access token request to the Sending System (see section [Authorization grant](10-3-7-twiin-07-token-request.md#Authorization-grant)). This enables the authorization server of the Sending System to determine if the requested access can be granted based on the provided authorization base.
 
 Since an authorization base is to be processed by the Sending System only, the form and contents of an authorization base are determined by the Sending System. The Receiving System should not take any dependency on the format or contents of an authorization base.
 
@@ -192,7 +192,7 @@ Since an authorization base is to be processed by the Sending System only, the f
 
 Healthcare professionals are identified in their EHR system by logging in with their personal account. When a user of the Receiving System wants to request resources at the Sending System, the Sending System must be able to identify the user at the Receiving System as a legitimate healthcare professional who is working for the receiving organization before it can provide the requested data. Therefore, the Receiving System must implement the appropriate means to ensure the authenticity of the user.
 
-The Sending System can identify the healthcare professional at the receiving organization that is requesting patient data by the following claims in the authorization assertion of the access token request (see [Authorization grant](10-3-7-twiin-07-token-request.md#authorization-grant)):
+The Sending System can identify the healthcare professional at the receiving organization that is requesting patient data by the following claims in the authorization assertion of the access token request (see [Authorization grant](10-3-7-twiin-07-token-request.md#Authorization-grant)):
 
 - **sub**: Identifier of the healthcare organization
 

@@ -1,132 +1,6 @@
 {
-  "generated_at": "2026-12-05T14:10:12.132100+00:00",
+  "generated_at": "2026-12-05T14:44:26.227378+00:00",
   "issues": [
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-technische-kern-1-2-0",
-      "source_markdown": "markdown/10-technische-kern-1-2-0.md",
-      "heading": "Componenten van de technische kern",
-      "block_index": 9,
-      "link_text": "verzenden en raadpleegbaar maken",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/5-vertrouwensmodel#Twee-typen-communicatiepatronen",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/5-vertrouwensmodel",
-      "fragment": "Twee-typen-communicatiepatronen",
-      "local_file": "5-vertrouwensmodel.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task",
-      "source_markdown": "markdown/10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md",
-      "heading": "Notification response",
-      "block_index": 27,
-      "link_text": "Notification message",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task#Notification-message",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task",
-      "fragment": "Notification-message",
-      "local_file": "10-3-2-twiin-02-cancel-notification-task.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z1-3-2-twiin-02-cancel-bgz-notification-task",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z1-bgz-implementatiewijzer-basisgegevensset-zorg-1/z1-3-bgz-volume-2b-transactions/z1-3-2-twiin-02-cancel-bgz-notification-task.md",
-      "heading": "Notification response",
-      "block_index": 28,
-      "link_text": "Notification message",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task#Notification-message",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task",
-      "fragment": "Notification-message",
-      "local_file": "../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-3-2-twiin-02-cancel-cor-notification-task",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.md",
-      "heading": "Notification response",
-      "block_index": 28,
-      "link_text": "Notification message",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task#Notification-message",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task",
-      "fragment": "Notification-message",
-      "local_file": "../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/cor-samenvatting-pve",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
-      "heading": "1. Validatie eisen",
-      "block_index": 3,
-      "link_text": "10.4.2 | TTA FHIR - Authorization | Client authentication",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-2-5-tta-fhir-authentication-authorization#Client-authentication",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-2-5-tta-fhir-authentication-authorization",
-      "fragment": "Client-authentication",
-      "local_file": "../../10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-5-tta-fhir-authentication-authorization.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/cor-samenvatting-pve",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
-      "heading": "1. Validatie eisen",
-      "block_index": 3,
-      "link_text": "Z3.2.1.2 | COR: Authentication & Authorization | Authorization base",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-2-1-2-cor-authentication-authorization#Authorization-base",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-2-1-2-cor-authentication-authorization",
-      "fragment": "Authorization-base",
-      "local_file": "z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-2-cor-authentication-authorization.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/cor-samenvatting-pve",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
-      "heading": "1. Validatie eisen",
-      "block_index": 3,
-      "link_text": "10.4.2 | TTA FHIR - Authorization | Authorization grant",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-2-5-tta-fhir-authentication-authorization#Authorization-grant",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/10-2-5-tta-fhir-authentication-authorization",
-      "fragment": "Authorization-grant",
-      "local_file": "../../10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-5-tta-fhir-authentication-authorization.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/cor-samenvatting-pve",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
-      "heading": "1. Validatie eisen",
-      "block_index": 3,
-      "link_text": "Z3.2.1.2 | COR: Authentication & Authorization | Access token request",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-2-1-2-cor-authentication-authorization#Access-token-request",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-2-1-2-cor-authentication-authorization",
-      "fragment": "Access-token-request",
-      "local_file": "z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-2-cor-authentication-authorization.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
-    {
-      "type": "internal_anchor_missing",
-      "status": "UNRESOLVED",
-      "source_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/cor-samenvatting-pve",
-      "source_markdown": "markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md",
-      "heading": "1. Validatie eisen",
-      "block_index": 3,
-      "link_text": "Z3.2.1.2 | COR: Authentication & Authorization | Client authentication",
-      "original_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-2-1-2-cor-authentication-authorization#Client-authentication",
-      "target_url": "https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-2-1-2-cor-authentication-authorization",
-      "fragment": "Client-authentication",
-      "local_file": "z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-2-cor-authentication-authorization.md",
-      "detail": "Anker niet aanwezig in uiteindelijke Markdown"
-    },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
       "status": "REVIEW_REQUIRED",
@@ -181,7 +55,7 @@
       "target_url": "https://confluence.vzvz.nl/pages/viewpage.action",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=56766747 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dd8492310>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=56766747 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa463853610>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -391,7 +265,7 @@
       "target_url": "https://confluence.vzvz.nl/pages/viewpage.action",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=50371337 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9ddb5c4ac0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=50371337 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa4621d1ac0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -405,7 +279,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-18%5D+Opvraag+metadata+bij+een+GtK-applicatie",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-18%5D+Opvraag+metadata+bij+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda9b80d0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-18%5D+Opvraag+metadata+bij+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa46265f880>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -419,7 +293,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-43%5D+Opvraag+gegevens+bij+een+andere+GtK-applicatie",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-43%5D+Opvraag+gegevens+bij+een+andere+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dd8683340>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-43%5D+Opvraag+gegevens+bij+een+andere+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa46265f970>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -433,7 +307,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+RAD-69%5D+Opvraag+beelden+bij+via+een+GtK-applicatie",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+RAD-69%5D+Opvraag+beelden+bij+via+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda337340>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+RAD-69%5D+Opvraag+beelden+bij+via+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa46288e8e0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -447,7 +321,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/Uitwisselconcept%3A++Push+-+Versturen",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/Uitwisselconcept%3A++Push+-+Versturen?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dd86836d0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/Uitwisselconcept%3A++Push+-+Versturen?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa46265f9a0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -461,7 +335,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda9b8520>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa46265f490>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -475,7 +349,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-42%5D+Registreren+metadata",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-42%5D+Registreren+metadata?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9ddb5c4b50>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-42%5D+Registreren+metadata?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa462726f70>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",

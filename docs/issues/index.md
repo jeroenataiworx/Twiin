@@ -1,18 +1,9 @@
 # Harvester-bevindingen
 
-**Aantal bevindingen:** 54
+**Aantal bevindingen:** 45
 
 De JSON-bronnen in `source/` blijven ongewijzigd. De bevindingen zijn een momentopname.
 
-- [internal_anchor_missing — Componenten van de technische kern](rm-651b1e747bb078825346.md)
-- [internal_anchor_missing — Notification response](rm-5c5bd03a08d4735443b4.md)
-- [internal_anchor_missing — Notification response](rm-b3607a82abdaa4590395.md)
-- [internal_anchor_missing — Notification response](rm-1802bda5c3211ec65636.md)
-- [internal_anchor_missing — 1. Validatie eisen](rm-3f61ac361e93406e4540.md)
-- [internal_anchor_missing — 1. Validatie eisen](rm-487e1b1ebad0fbfb93e7.md)
-- [internal_anchor_missing — 1. Validatie eisen](rm-6eb1857a01be958012d1.md)
-- [internal_anchor_missing — 1. Validatie eisen](rm-29ae8d4645ff8d8e8f98.md)
-- [internal_anchor_missing — 1. Validatie eisen](rm-44cbf25eb58b5ea82e29.md)
 - [OUT_OF_SCOPE_CONNECTION — markdown/1-leeswijzer/1-2-begrippen.md](rm-36f7d3c0e8eaf181eb5c.md)
 - [OUT_OF_SCOPE_CONNECTION — markdown/2-release-informatie/2-1-voorgaande-releases.md](rm-31eeeb88add9348c9f5c.md)
 - [OUT_OF_SCOPE_CONNECTION — markdown/2-release-informatie/2-1-voorgaande-releases.md](rm-bfb33261ce13a3ae594f.md)

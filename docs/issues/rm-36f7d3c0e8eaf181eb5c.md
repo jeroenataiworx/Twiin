@@ -2,7 +2,7 @@
 
 **Issue-ID:** `36f7d3c0e8eaf181eb5c`  
 **Bronbestand:** `issues.json`  
-**Bronrecord:** `10`  
+**Bronrecord:** `1`  
 **Type:** `OUT_OF_SCOPE_CONNECTION`  
 **Status op exportmoment:** `REVIEW_REQUIRED`  
 

@@ -2,7 +2,7 @@
 
 **Issue-ID:** `ac6ba001deec584fbca9`  
 **Bronbestand:** `issues.json`  
-**Bronrecord:** `33`  
+**Bronrecord:** `24`  
 **Type:** `OUT_OF_SCOPE_CONNECTION`  
 **Status op exportmoment:** `REVIEW_REQUIRED`  
 
@@ -39,6 +39,6 @@ NB. ten opzichte van de transacties die in de kern zijn beschreven, zijn er voor
   "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten",
   "fragment": null,
   "http_status": null,
-  "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda9b8520>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+  "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7fa46265f490>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
 }
 ```

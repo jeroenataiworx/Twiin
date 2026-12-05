@@ -10013,7 +10013,7 @@
 <tr>
 <td><strong>Retrieve Timeline data</strong> ;</td>
 <td>5 <strong>required</strong> ;</td>
-<td>Using the endpoints the GtK uses this information to send the query. With this transaction a SAML token is included ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query.html">10.5.7 | IHE ITI-38 | Cross Gateway Query</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query/10-4-2-1-iti-38-examples.html#iti-38-request">10.5.7.1 | ITI-38 examples | ITI 38 request</a> ;</td>
+<td>Using the endpoints the GtK uses this information to send the query. With this transaction a SAML token is included ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query.html">10.5.7 | IHE ITI-38 | Cross Gateway Query</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query/10-4-2-1-iti-38-examples.html#ITI-38-request">10.5.7.1 | ITI-38 examples | ITI 38 request</a> ;</td>
 </tr>
 <tr>
 <td>6 optional ;</td>
@@ -10027,13 +10027,13 @@
 </tr>
 <tr>
 <td>8 <strong>required</strong> ;</td>
-<td>After the ‘closed authentication’ transaction is done, the Responding GtK retrieves the metadata at the XIS(es) connected with the Responding Gtk and sends this back to the Initiating Gateway. ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query.html">10.5.7 | IHE ITI-38 | Cross Gateway Query</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query/10-4-2-1-iti-38-examples.html#iti-38-response">10.5.7.1 | ITI-38 examples | ITI 38 response</a> ;   The Initiating GtK bundles the replies of the one or more Responding GtK’s and sends this back to the XIS application originally requesting the data from the Initiation Request. A Timeline can now be built using this data in the XIS ;</td>
+<td>After the ‘closed authentication’ transaction is done, the Responding GtK retrieves the metadata at the XIS(es) connected with the Responding Gtk and sends this back to the Initiating Gateway. ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query.html">10.5.7 | IHE ITI-38 | Cross Gateway Query</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-2-ihe-iti-38-cross-gateway-query/10-4-2-1-iti-38-examples.html#ITI-38-response">10.5.7.1 | ITI-38 examples | ITI 38 response</a> ;   The Initiating GtK bundles the replies of the one or more Responding GtK’s and sends this back to the XIS application originally requesting the data from the Initiation Request. A Timeline can now be built using this data in the XIS ;</td>
 <td></td>
 </tr>
 <tr>
 <td><strong>Retrieve Document</strong> ;</td>
 <td>9 <strong>required</strong> ;</td>
-<td>Using the Timeline data, a request for a document can now be done from within the XIS (Consumer, connected to the Initiating GtK). ;   The XIS then sends this request to the Initiating GtK. ;   The Initiating GtK then sends a request including a SAML token to the Responding GtK where the XIS (Source, connected to the Responding GtK) is behind and the requested document is available. ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve.html">10.5.8 | IHE ITI-39 | Cross Gateway Retrieve</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve/10-4-3-1-iti-39-examples.html#iti-39-request">10.5.8.1 | ITI-39 examples | ITI 39 request</a> ;</td>
+<td>Using the Timeline data, a request for a document can now be done from within the XIS (Consumer, connected to the Initiating GtK). ;   The XIS then sends this request to the Initiating GtK. ;   The Initiating GtK then sends a request including a SAML token to the Responding GtK where the XIS (Source, connected to the Responding GtK) is behind and the requested document is available. ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve.html">10.5.8 | IHE ITI-39 | Cross Gateway Retrieve</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve/10-4-3-1-iti-39-examples.html#ITI-39-request">10.5.8.1 | ITI-39 examples | ITI 39 request</a> ;</td>
 </tr>
 <tr>
 <td>10 option ;</td>
@@ -10047,7 +10047,7 @@
 </tr>
 <tr>
 <td>12 <strong>required</strong> ;</td>
-<td>After the ‘closed authentication’ transaction is done, the Responding GtK retrieves the document from the XIS where this document is available and sends this back to the Initiating Gateway ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve.html">10.5.8 | IHE ITI-39 | Cross Gateway Retrieve</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve/10-4-3-1-iti-39-examples.html#iti-39-response">10.5.8.1 | ITI-39 examples | ITI 39 response</a> ;   The Initiating Gateway on its turn returns this document to the XIS from where the document is requested from. ;</td>
+<td>After the ‘closed authentication’ transaction is done, the Responding GtK retrieves the document from the XIS where this document is available and sends this back to the Initiating Gateway ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve.html">10.5.8 | IHE ITI-39 | Cross Gateway Retrieve</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-3-ihe-iti-39-cross-gateway-retrieve/10-4-3-1-iti-39-examples.html#ITI-39-response">10.5.8.1 | ITI-39 examples | ITI 39 response</a> ;   The Initiating Gateway on its turn returns this document to the XIS from where the document is requested from. ;</td>
 <td></td>
 </tr>
 <tr>
@@ -10063,12 +10063,12 @@
 <tr>
 <td><strong>Retrieving Images</strong> ;</td>
 <td>15 <strong>required</strong> ;</td>
-<td>It is also possible the request is done for images instead of documents. Prior to this transaction a KOS object is retrieved using steps 9-12. Using the information in the retrieved KOS object images can be requested. ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d.html">10.5.9 | IHE RAD-75 | Cross Gateway Retrieve Imaging Document Set</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d/10-4-6-1-rad-75-examples.html#rad-75-request">10.5.9 | RAD-75 examples | RAD 75 request</a> ;</td>
+<td>It is also possible the request is done for images instead of documents. Prior to this transaction a KOS object is retrieved using steps 9-12. Using the information in the retrieved KOS object images can be requested. ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d.html">10.5.9 | IHE RAD-75 | Cross Gateway Retrieve Imaging Document Set</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d/10-4-6-1-rad-75-examples.html#RAD-75-request">10.5.9 | RAD-75 examples | RAD 75 request</a> ;</td>
 </tr>
 <tr>
 <td></td>
 <td>16 <strong>required</strong> ;</td>
-<td>The images are sent back <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d.html">10.5.9 | IHE RAD-75 | Cross Gateway Retrieve Imaging Document Set</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d/10-4-6-1-rad-75-examples.html#rad-75-response">10.5.9 | RAD-75 examples | RAD 75 response</a> ;</td>
+<td>The images are sent back <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d.html">10.5.9 | IHE RAD-75 | Cross Gateway Retrieve Imaging Document Set</a> ;   <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-4-6-ihe-rad-75-cross-gateway-retrieve-imaging-d/10-4-6-1-rad-75-examples.html#RAD-75-response">10.5.9 | RAD-75 examples | RAD 75 response</a> ;</td>
 </tr>
 </tbody>
 </table>
