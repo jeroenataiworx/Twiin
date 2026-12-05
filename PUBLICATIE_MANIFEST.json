@@ -2,11 +2,11 @@
   "generator": "ResearchMaster GitHub Static Export",
   "version": "0.1.9",
   "mkdocsBaseline": "1.0.6",
-  "generatedAtUtc": "2026-12-05T13:51:46.888808+00:00",
+  "generatedAtUtc": "2026-12-05T14:10:31.281172+00:00",
   "sourcePackageName": "input",
   "documentation": {
-    "name": "Twiin AS",
-    "version": "1.5.0"
+    "name": "AORTA",
+    "version": "8.5.2"
   },
   "sourceFiles": [
     {

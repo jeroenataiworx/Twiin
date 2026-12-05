@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:51:26.939370+00:00",
+  "generated_at": "2026-12-05T14:10:12.132100+00:00",
   "issues": [
     {
       "type": "internal_anchor_missing",
@@ -181,7 +181,7 @@
       "target_url": "https://confluence.vzvz.nl/pages/viewpage.action",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=56766747 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccf91ed00>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=56766747 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dd8492310>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -391,7 +391,7 @@
       "target_url": "https://confluence.vzvz.nl/pages/viewpage.action",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=50371337 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccfb8d3a0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /pages/viewpage.action?pageId=50371337 (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9ddb5c4ac0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -405,7 +405,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-18%5D+Opvraag+metadata+bij+een+GtK-applicatie",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-18%5D+Opvraag+metadata+bij+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccf9f3670>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-18%5D+Opvraag+metadata+bij+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda9b80d0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -419,7 +419,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-43%5D+Opvraag+gegevens+bij+een+andere+GtK-applicatie",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-43%5D+Opvraag+gegevens+bij+een+andere+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccecaf070>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-43%5D+Opvraag+gegevens+bij+een+andere+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dd8683340>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -433,7 +433,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+RAD-69%5D+Opvraag+beelden+bij+via+een+GtK-applicatie",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+RAD-69%5D+Opvraag+beelden+bij+via+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccefc1c40>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+RAD-69%5D+Opvraag+beelden+bij+via+een+GtK-applicatie?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda337340>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -447,7 +447,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/Uitwisselconcept%3A++Push+-+Versturen",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/Uitwisselconcept%3A++Push+-+Versturen?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccefc14c0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/Uitwisselconcept%3A++Push+-+Versturen?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dd86836d0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -461,7 +461,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccff63fd0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-41%5D+Aanmelden+documenten?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9dda9b8520>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
@@ -475,7 +475,7 @@
       "target_url": "https://confluence.vzvz.nl/display/Twiin/%5BIHE%3AXDS+ITI-42%5D+Registreren+metadata",
       "fragment": null,
       "http_status": null,
-      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-42%5D+Registreren+metadata?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7faccfcec8e0>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
+      "detail": "Externe HTTP-controle mislukt: HTTPSConnectionPool(host='confluence.vzvz.nl', port=443): Max retries exceeded with url: /display/Twiin/%5BIHE%3AXDS+ITI-42%5D+Registreren+metadata?src=contextnavpagetreemode (Caused by ConnectTimeoutError(<HTTPSConnection(host='confluence.vzvz.nl', port=443) at 0x7f9ddb5c4b50>, 'Connection to confluence.vzvz.nl timed out. (connect timeout=15)'))"
     },
     {
       "type": "OUT_OF_SCOPE_CONNECTION",
