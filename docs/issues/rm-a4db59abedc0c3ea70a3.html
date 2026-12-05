@@ -1,0 +1,47 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><title>ResearchMaster issue</title><style>body{font:15px/1.5 system-ui;max-width:1000px;margin:2rem auto;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#175da8}</style><pre># OUT_OF_SCOPE_CONNECTION — 1. Validatie eisen
+
+**Issue-ID:** `a4db59abedc0c3ea70a3`  
+**Bronbestand:** `issues.json`  
+**Bronrecord:** `52`  
+**Type:** `OUT_OF_SCOPE_CONNECTION`  
+**Status op exportmoment:** `REVIEW_REQUIRED`  
+
+## Bronverwijzingen
+
+<a href="../twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.html">Bekijk bron in het statische model</a>
+
+<a href="../../source/markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.html">Bekijk oorspronkelijke Markdown in het pakket</a>
+
+**Bronpad:** `markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md`
+
+## Gecontroleerde bronuitsnede
+
+```markdown
+| COR-2a-NS-03 ; | network security ; | GTK verzender, GTK ontvanger ; | GTK verzender en GTK ontvanger maken gebruik van de juiste cryptografische algoritmes. ; | Verplicht gebruik van de volgende cryptografische algoritmes: ;     Certificate Verification: ECDSA of RSA ;     Key exchange: ECDHE ;     Bulk encryption: AES-256-GCM of ChaCha20-Poly1305 of AES-128-GCM ;     Hash functions: SHA-512 of SHA-384 of SHA-256 ;     Zie <a href="https://www.ncsc.nl/documenten/publicaties/2021/januari/19/ict-beveiligingsrichtlijnen-voor-transport-layer-security-2.1">https://www.ncsc.nl/documenten/publicaties/2021/januari/19/ict-beveiligingsrichtlijnen-voor-transport-layer-security-2.1</a> ; |
+| COR-2a-NS-04 ; | network security ; | GTK verzender, GTK ontvanger ; | GTK verzender en GTK ontvanger controleren minimaal ieder uur door middel van CRL of OCSP de geldigheid van de certificaten van systemen waarmee transacties plaatsvinden. ; | Zie <a href="../../10-technische-kern-1-2-0/10-4-kern-volume-1b-technical-agreements-gf/10-2-10-netwerk-level-security-mtls-1.html">10.4.7 \| Network level security</a> ; |
+| COR-2a-NS-05 ; | network security ; | GTK verzender, GTK ontvanger ; | Wanneer GTK verzender en GTK ontvanger de geldigheid van een UZI-servercertficaat controleren, doen zij dit op basis van de afspraken in het Certification Practice Statement (CPS) UZI-register. ; | Zie <a href="https://www.zorgcsp.nl/certification-practice-statement-cps">Certification Practice Statement (CPS) \| Zorg CSP</a>, artikel 4.5.2 ;   CRL’s: <a href="https://www.zorgcsp.nl/certificate-revocation-lists-crl-s">https://www.zorgcsp.nl/certificate-revocation-lists-crl-s</a> ; |
+| COR-2a-NS-06 ; | network security ; | GTK verzender, GTK ontvanger ; | Wanneer GTK verzender en GTK ontvanger de geldigheid van een PKIo-servercertficaat controleren, doen zij dit op basis van de afspraken in het Certification Practice Statement (CPS) PKIoverheid. ; | Zie <a href="https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm">https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm</a>, hoofdstuk 2 ; |
+|  |  |  |  |  |
+| COR-2b-trans-01 ; | Transactions - BgZ interactions ; | GTK verzender ; | GTK verzender is in staat een Workflow-Task aan te maken ; | Transactie 1 van <a href="z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.html">Z3.2.1.1 \| COR - Data interactions</a> ; |
+| COR-2b-trans-02 ; | Transactions - BgZ interactions ; | GTK verzender ; | GTK verzender is in staat een notificatie-create-request te versturen ; | Transactie 2 van <a href="z3-2-cor-volume-2a-twiin-technical-agreement/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/z3-2-1-1-cor-data-interactions.html">Z3.2.1.1 \| COR - Data interactions</a> ;   Specificatie: <a href="../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-1-twiin-01-send-notification-task.md#request-message">10.5.1 \| Twiin-01 \| Send Notification Task \| Request message</a> ; |
+```
+
+## Volledige oorspronkelijke bevinding
+
+```json
+{
+  &quot;type&quot;: &quot;OUT_OF_SCOPE_CONNECTION&quot;,
+  &quot;status&quot;: &quot;REVIEW_REQUIRED&quot;,
+  &quot;source_url&quot;: &quot;https://afsprakenstelsel.twiin.nl/normatief/ta150/cor-samenvatting-pve&quot;,
+  &quot;source_markdown&quot;: &quot;markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/cor-samenvatting-pve.md&quot;,
+  &quot;heading&quot;: &quot;1. Validatie eisen&quot;,
+  &quot;block_index&quot;: 3,
+  &quot;link_text&quot;: &quot;https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm&quot;,
+  &quot;original_url&quot;: &quot;https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm&quot;,
+  &quot;target_url&quot;: &quot;https://cps.pkioverheid.nl/cps_unified-v5_0-en.htm&quot;,
+  &quot;fragment&quot;: null,
+  &quot;http_status&quot;: 404,
+  &quot;detail&quot;: &quot;Externe HTTP-controle: HTTP 404&quot;
+}
+```
+</pre></html>

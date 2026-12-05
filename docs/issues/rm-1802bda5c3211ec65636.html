@@ -1,0 +1,45 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><title>ResearchMaster issue</title><style>body{font:15px/1.5 system-ui;max-width:1000px;margin:2rem auto;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#175da8}</style><pre># internal_anchor_missing — Notification response
+
+**Issue-ID:** `1802bda5c3211ec65636`  
+**Bronbestand:** `issues.json`  
+**Bronrecord:** `4`  
+**Type:** `internal_anchor_missing`  
+**Status op exportmoment:** `UNRESOLVED`  
+
+## Bronverwijzingen
+
+<a href="../twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.html">Bekijk bron in het statische model</a>
+
+<a href="../../source/markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.html">Bekijk oorspronkelijke Markdown in het pakket</a>
+
+**Bronpad:** `markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.md`
+
+## Gecontroleerde bronuitsnede
+
+```markdown
+### Notification response
+
+This message must be provided when a success or error condition needs to be communicated in response to an inbound <a href="../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md#Notification-message">Notification message</a>. Success is only indicated once the Notification is received and completely processed.
+
+To enable the Sending GTK to know the outcome of technical / syntactic processing of the Notification Task, the Receiving GTK must return either an empty body or an OperationOutcome resource. This body must be accompanied with the correct HTTP status code, e.g.:
+```
+
+## Volledige oorspronkelijke bevinding
+
+```json
+{
+  &quot;type&quot;: &quot;internal_anchor_missing&quot;,
+  &quot;status&quot;: &quot;UNRESOLVED&quot;,
+  &quot;source_url&quot;: &quot;https://afsprakenstelsel.twiin.nl/normatief/ta150/z3-3-2-twiin-02-cancel-cor-notification-task&quot;,
+  &quot;source_markdown&quot;: &quot;markdown/twiin-implementatiewijzer-zorgtoepassingen/z3-cor-implementatiewijzer-correspondentie-1-2-0-t/z3-3-cor-volume-2b-transacties/z3-3-2-twiin-02-cancel-cor-notification-task.md&quot;,
+  &quot;heading&quot;: &quot;Notification response&quot;,
+  &quot;block_index&quot;: 28,
+  &quot;link_text&quot;: &quot;Notification message&quot;,
+  &quot;original_url&quot;: &quot;https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task#Notification-message&quot;,
+  &quot;target_url&quot;: &quot;https://afsprakenstelsel.twiin.nl/normatief/ta150/10-3-2-twiin-02-cancel-notification-task&quot;,
+  &quot;fragment&quot;: &quot;Notification-message&quot;,
+  &quot;local_file&quot;: &quot;../../../10-technische-kern-1-2-0/10-3-kern-volume-2b-transactions-tta/10-3-2-twiin-02-cancel-notification-task.md&quot;,
+  &quot;detail&quot;: &quot;Anker niet aanwezig in uiteindelijke Markdown&quot;
+}
+```
+</pre></html>
